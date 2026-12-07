@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113838039747244032"
+      ]
+    },
+    "author_id": "1983727547142828035",
+    "conversation_id": "2113833034965553270",
+    "created_at": "2026-10-24T03:40:38.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T04:40:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113838045862789215"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/mqmRCG88GL",
+          "end": 33,
+          "expanded_url": "https://x.com/copper1234000/status/2113838045862789215/photo/1",
+          "media_key": "3_2113838039747244032",
+          "start": 10,
+          "url": "https://t.co/mqmRCG88GL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113838045862789215",
+    "in_reply_to_user_id": "1983727547142828035",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113838039747244032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113833034965553270",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好奇心是不是太低了 https://t.co/mqmRCG88GL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 675,
+        "media_key": "3_2113838039747244032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVXcf1_XsAAv4TR.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2008,
+        "media_key": "3_2113833028233379840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVXX8IpWwAAfQZ8.jpg",
+        "width": 1201
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113838039747244032"
+          ]
+        },
+        "author_id": "1983727547142828035",
+        "conversation_id": "2113833034965553270",
+        "created_at": "2026-10-24T03:40:38.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:40:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113838045862789215"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mqmRCG88GL",
+              "end": 33,
+              "expanded_url": "https://x.com/copper1234000/status/2113838045862789215/photo/1",
+              "media_key": "3_2113838039747244032",
+              "start": 10,
+              "url": "https://t.co/mqmRCG88GL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113838045862789215",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113838039747244032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113833034965553270",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好奇心是不是太低了 https://t.co/mqmRCG88GL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113833028233379840"
+          ]
+        },
+        "author_id": "1983727547142828035",
+        "conversation_id": "2113833034965553270",
+        "created_at": "2026-10-24T03:20:43.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:20:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113833034965553270"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KRTvtBPxEY",
+              "end": 65,
+              "expanded_url": "https://x.com/copper1234000/status/2113833034965553270/photo/1",
+              "media_key": "3_2113833028233379840",
+              "start": 42,
+              "url": "https://t.co/KRTvtBPxEY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113833034965553270",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113833028233379840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 134,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "对不起，那咋办，你报警吧\n这张图从三月拖到现在不就是这个原因吗\n我将在x严肃找素材 https://t.co/KRTvtBPxEY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113838045862789215",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6673,
+          "following_count": 587,
+          "like_count": 5683,
+          "listed_count": 3,
+          "media_count": 627,
+          "tweet_count": 9067
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

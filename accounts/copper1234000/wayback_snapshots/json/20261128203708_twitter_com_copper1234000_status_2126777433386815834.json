@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2126739495869612394",
+    "created_at": "2026-11-28T20:37:08.000Z",
+    "display_text_range": [
+      13,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T21:37:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126777433386815834"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2121241511887261696",
+          "start": 0,
+          "username": "weltflucht2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126777433386815834",
+    "in_reply_to_user_id": "2121241511887261696",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126739495869612394",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@weltflucht2 其实一般不是问机，感觉是人有想法然后和机讨论然后做出来…！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2126739495869612394",
+        "created_at": "2026-11-28T20:37:08.000Z",
+        "display_text_range": [
+          13,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:37:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126777433386815834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2121241511887261696",
+              "start": 0,
+              "username": "weltflucht2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126777433386815834",
+        "in_reply_to_user_id": "2121241511887261696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126739495869612394",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@weltflucht2 其实一般不是问机，感觉是人有想法然后和机讨论然后做出来…！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2121241511887261696",
+        "conversation_id": "2126739495869612394",
+        "created_at": "2026-11-28T18:06:23.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:06:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126739495869612394"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126739495869612394",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 698,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "其实我真的好懵逼啊我每天问机前端后端的事 机就跟我说我们有vps就够了这就是我们的后端了 我每天看着互关搓后端加好多功能做出来一堆很高级的东西我就想知道到底都是怎么问的机 明明我thinking开的不是low和medium啊？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126777433386815834",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7148,
+          "following_count": 663,
+          "like_count": 6248,
+          "listed_count": 5,
+          "media_count": 661,
+          "tweet_count": 9860
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-13T14:28:31.000Z",
+        "description": "=露/陆\n和机勾的日常号 包含大量碎碎念",
+        "id": "2121241511887261696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126770302155911583",
+        "name": "如果讓我來談論愛的話",
+        "pinned_tweet_id": "2121587439240441907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121241511887261696/1794580275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121249876713537536/gjlJ9NeS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 126,
+          "like_count": 530,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 421
+        },
+        "url": "",
+        "username": "weltflucht2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

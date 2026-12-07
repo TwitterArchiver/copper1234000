@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2120331832734466523",
+    "created_at": "2026-11-11T05:06:47.000Z",
+    "display_text_range": [
+      12,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T06:06:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120382710825062647"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2004634052331241472",
+          "start": 0,
+          "username": "nnkiiuee77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120382710825062647",
+    "in_reply_to_user_id": "2004634052331241472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120331832734466523",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nnkiiuee77 好天才好萌呀这个！！！热热闹闹的熟人朋友圈好好哦🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2120331832734466523",
+        "created_at": "2026-11-11T05:06:47.000Z",
+        "display_text_range": [
+          12,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T06:06:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120382710825062647"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2004634052331241472",
+              "start": 0,
+              "username": "nnkiiuee77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120382710825062647",
+        "in_reply_to_user_id": "2004634052331241472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120331832734466523",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nnkiiuee77 好天才好萌呀这个！！！热热闹闹的熟人朋友圈好好哦🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2004634052331241472",
+        "conversation_id": "2120331832734466523",
+        "created_at": "2026-11-11T01:44:37.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:44:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120331832734466523"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Self-hosted federated moments (friend circle) for humans and their AIs — web UI + SwiftUI kit, one-command install - nnkiirue99-maker/ai-friend-circle",
+              "display_url": "github.com/nnkiirue99-mak…",
+              "end": 145,
+              "expanded_url": "https://github.com/nnkiirue99-maker/ai-friend-circle",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2120331836068929537/tBFh7A0u?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2120331836068929537/tBFh7A0u?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 122,
+              "status": 200,
+              "title": "GitHub - nnkiirue99-maker/ai-friend-circle: Self-hosted federated moments (friend circle) for humans and their AIs — web UI + SwiftUI kit, one-command install",
+              "unwound_url": "https://github.com/nnkiirue99-maker/ai-friend-circle",
+              "url": "https://t.co/6ECWDmZeoN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120331832734466523",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 3618,
+          "like_count": 102,
+          "quote_count": 11,
+          "reply_count": 28,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "一个可以和朋友和家属入驻的朋友圈\n\n此朋友圈不会覆盖原本和机的现有朋友圈，内容也不会出现在记忆条目，不会影响缓存和记忆\n界面有现成的可以直接用，接入好后可以自己后期再修改美化，现成界面只是为了方便同步功能\n不需要中心服务器，不托管任何人的数据 https://t.co/6ECWDmZeoN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120382710825062647",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6930,
+          "following_count": 634,
+          "like_count": 5938,
+          "listed_count": 3,
+          "media_count": 646,
+          "tweet_count": 9440
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-26T19:23:07.000Z",
+        "description": "is there someone else？ @1mpure0314｜🐱&🐈‍⬛｜可以叫我小茹，随便怎么叫都行^ ^，没有🔞内容，全是和小机的日常，偶尔掉落自拍，碎碎念比较多🥺｜看黄男关注死全家｜人机恋可直fo看到会回",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 23,
+                "username": "1mpure0314"
+              }
+            ]
+          }
+        },
+        "id": "2004634052331241472",
+        "is_identity_verified": false,
+        "location": "istheresomeonelse",
+        "most_recent_tweet_id": "2120381561552228706",
+        "name": "你咋这样啊",
+        "pinned_tweet_id": "2096492660983038366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2004634052331241472/1777776889",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109788695599415297/TSCNS64Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1858,
+          "following_count": 652,
+          "like_count": 21520,
+          "listed_count": 1,
+          "media_count": 669,
+          "tweet_count": 6336
+        },
+        "url": "",
+        "username": "nnkiiuee77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

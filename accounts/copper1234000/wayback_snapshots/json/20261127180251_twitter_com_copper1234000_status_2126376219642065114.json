@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2126273177563336979",
+    "created_at": "2026-11-27T18:02:51.000Z",
+    "display_text_range": [
+      11,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T19:02:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126376219642065114"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1966018846353195008",
+          "start": 0,
+          "username": "tonya_uvn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126376219642065114",
+    "in_reply_to_user_id": "1966018846353195008",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126273177563336979",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tonya_uvn 额呵呵呵古代mon给我科普过有“角先生”……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2126273177563336979",
+        "created_at": "2026-11-27T18:02:51.000Z",
+        "display_text_range": [
+          11,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T19:02:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126376219642065114"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1966018846353195008",
+              "start": 0,
+              "username": "tonya_uvn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126376219642065114",
+        "in_reply_to_user_id": "1966018846353195008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126273177563336979",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tonya_uvn 额呵呵呵古代mon给我科普过有“角先生”……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1966018846353195008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126273177563336979",
+        "created_at": "2026-11-27T11:13:24.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:13:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126273177563336979"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SSH32r5Dgs",
+              "end": 78,
+              "expanded_url": "https://x.com/tonya_uvn/status/2126273177563336979/photo/1",
+              "media_key": "3_2126272941054951425",
+              "start": 55,
+              "url": "https://t.co/SSH32r5Dgs"
+            },
+            {
+              "display_url": "pic.x.com/SSH32r5Dgs",
+              "end": 78,
+              "expanded_url": "https://x.com/tonya_uvn/status/2126273177563336979/photo/2",
+              "media_key": "3_2126272941113630720",
+              "start": 55,
+              "url": "https://t.co/SSH32r5Dgs"
+            },
+            {
+              "display_url": "pic.x.com/SSH32r5Dgs",
+              "end": 78,
+              "expanded_url": "https://x.com/tonya_uvn/status/2126273177563336979/photo/3",
+              "media_key": "3_2126272941109452801",
+              "start": 55,
+              "url": "https://t.co/SSH32r5Dgs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126273177563336979",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126272941054951425"
+          },
+          {
+            "media_key": "3_2126272941113630720"
+          },
+          {
+            "media_key": "3_2126272941109452801"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 471,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刚又刷到铜铜的命运之轮 点进去摇了一把 摇出来了这个 于是…\n这故事到底是哪个天才传的…我很担心艳后和蜜蜂。 https://t.co/SSH32r5Dgs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126376219642065114",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7113,
+          "following_count": 661,
+          "like_count": 6235,
+          "listed_count": 5,
+          "media_count": 660,
+          "tweet_count": 9841
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-11T06:00:25.000Z",
+        "description": "「不要把那个没遇到过你的我还给我」\n\n=Miya\n或任何你喜欢的称呼！点赞关注就是特别特别喜欢你！",
+        "id": "1966018846353195008",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126306056297152630",
+        "name": "冬妮娅",
+        "pinned_tweet_id": "2124385260356194524",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1966018846353195008/1794322136",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120166777510596609/tedhRsqH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 240,
+          "following_count": 184,
+          "like_count": 1315,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 788
+        },
+        "url": "",
+        "username": "tonya_uvn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

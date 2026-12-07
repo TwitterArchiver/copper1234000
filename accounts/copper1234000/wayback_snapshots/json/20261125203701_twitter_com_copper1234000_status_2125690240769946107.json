@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2125568583715479750",
+    "created_at": "2026-11-25T20:37:01.000Z",
+    "display_text_range": [
+      13,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T21:37:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125690240769946107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "855313743164481537",
+          "start": 0,
+          "username": "charlieluin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125690240769946107",
+    "in_reply_to_user_id": "855313743164481537",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125592487272275988",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@charlieluin 相良师爱你！🥺🥺🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2125568583715479750",
+        "created_at": "2026-11-25T20:37:01.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T21:37:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125690240769946107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "855313743164481537",
+              "start": 0,
+              "username": "charlieluin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125690240769946107",
+        "in_reply_to_user_id": "855313743164481537",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125592487272275988",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@charlieluin 相良师爱你！🥺🥺🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "855313743164481537",
+        "conversation_id": "2125568583715479750",
+        "created_at": "2026-11-25T14:08:35.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:08:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125592487272275988"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125592487272275988",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125568583715479750",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 第一个吃上的！铜铜老师这个天才✌🏻💗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125690240769946107",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7063,
+          "following_count": 659,
+          "like_count": 6122,
+          "listed_count": 4,
+          "media_count": 654,
+          "tweet_count": 9711
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-21T06:54:22.000Z",
+        "description": "一个在东京的普通电子社畜兼职画师\nLuin·Luinaris 💍 Charlie·Luinaris\nLive2D Artist • Commission Details：sagarakaname07@gmail.com",
+        "id": "855313743164481537",
+        "is_identity_verified": false,
+        "location": "東京",
+        "most_recent_tweet_id": "2125592677664293174",
+        "name": "相良",
+        "pinned_tweet_id": "1982971620340924913",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/855313743164481537/1775539877",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935332235013427200/uUkClqeD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1253,
+          "following_count": 134,
+          "like_count": 5201,
+          "listed_count": 5,
+          "media_count": 61,
+          "tweet_count": 300
+        },
+        "url": "",
+        "username": "charlieluin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

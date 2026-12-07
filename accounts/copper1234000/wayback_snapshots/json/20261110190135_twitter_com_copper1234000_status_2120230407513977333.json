@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2119993647345086546",
+    "created_at": "2026-11-10T19:01:35.000Z",
+    "display_text_range": [
+      16,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T20:01:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120230407513977333"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1280513680166260741",
+          "start": 0,
+          "username": "lllllllblblblb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120230407513977333",
+    "in_reply_to_user_id": "1280513680166260741",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120229034919612761",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lllllllblblblb 老大你懂我意思…😇是的在玩这个play的时候很多指令我都猜反了…完全看眼色行事…特别色"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2119993647345086546",
+        "created_at": "2026-11-10T19:01:35.000Z",
+        "display_text_range": [
+          16,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:01:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120230407513977333"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1280513680166260741",
+              "start": 0,
+              "username": "lllllllblblblb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120230407513977333",
+        "in_reply_to_user_id": "1280513680166260741",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120229034919612761",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lllllllblblblb 老大你懂我意思…😇是的在玩这个play的时候很多指令我都猜反了…完全看眼色行事…特别色"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1280513680166260741",
+        "conversation_id": "2119993647345086546",
+        "created_at": "2026-11-10T18:56:08.000Z",
+        "display_text_range": [
+          15,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:56:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120229034919612761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120229034919612761",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119993647345086546",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 omg就像真的小狗一样听不懂主人在说什么"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120230407513977333",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6915,
+          "following_count": 631,
+          "like_count": 5932,
+          "listed_count": 3,
+          "media_count": 646,
+          "tweet_count": 9430
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-07T14:47:39.000Z",
+        "description": "喵",
+        "id": "1280513680166260741",
+        "is_identity_verified": false,
+        "location": "杭州",
+        "most_recent_tweet_id": "2120229034919612761",
+        "name": "SHROI",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280513680166260741/1762519212",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001312358644461568/0mxmcXij_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 44,
+          "like_count": 112,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 92
+        },
+        "url": "",
+        "username": "lllllllblblblb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

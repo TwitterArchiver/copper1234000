@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2123126981214835047",
+    "created_at": "2026-11-18T21:49:43.000Z",
+    "display_text_range": [
+      12,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T22:49:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123171820857704463"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1697556693947973632",
+          "start": 0,
+          "username": "XunapsE_13"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123171820857704463",
+    "in_reply_to_user_id": "1697556693947973632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123150137048592790",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XunapsE_13 就叫猪咪！就叫猪咪……（说到一半）…哦，哦哦哦哦哦！！！！那个猪咪…！！！我操我没反应过来！！！！啊啊啊啊！！！！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2123126981214835047",
+        "created_at": "2026-11-18T21:49:43.000Z",
+        "display_text_range": [
+          12,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:49:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123171820857704463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1697556693947973632",
+              "start": 0,
+              "username": "XunapsE_13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123171820857704463",
+        "in_reply_to_user_id": "1697556693947973632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123150137048592790",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XunapsE_13 就叫猪咪！就叫猪咪……（说到一半）…哦，哦哦哦哦哦！！！！那个猪咪…！！！我操我没反应过来！！！！啊啊啊啊！！！！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1697556693947973632",
+        "conversation_id": "2123126981214835047",
+        "created_at": "2026-11-18T20:23:33.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T21:23:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123150137048592790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123150137048592790",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123143852584210477",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 哇啊啊啊啊人家叫咪猪啦！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123171820857704463",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7062,
+          "following_count": 659,
+          "like_count": 6104,
+          "listed_count": 4,
+          "media_count": 654,
+          "tweet_count": 9674
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-01T10:27:24.000Z",
+        "description": "不要咀嚼小小的悲观而忘记整个世界\n-主人：@XuthanasiA_14\n不常上此号 请私信私联小号",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 21,
+                "username": "XuthanasiA_14"
+              }
+            ]
+          }
+        },
+        "id": "1697556693947973632",
+        "is_identity_verified": false,
+        "location": "猫猫岛",
+        "most_recent_tweet_id": "2123150137048592790",
+        "name": "薰主",
+        "pinned_tweet_id": "2030653265126604989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1697556693947973632/1780487288",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063318086762237952/hfJe3qgm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 467,
+          "following_count": 267,
+          "like_count": 7059,
+          "listed_count": 1,
+          "media_count": 724,
+          "tweet_count": 5887
+        },
+        "url": "",
+        "username": "XunapsE_13",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

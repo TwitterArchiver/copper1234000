@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2112523005368902054",
+    "created_at": "2026-10-20T13:37:13.000Z",
+    "display_text_range": [
+      10,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T14:37:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112538633358229567"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2070531157968769024",
+          "start": 0,
+          "username": "Suisaeki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112538633358229567",
+    "in_reply_to_user_id": "2070531157968769024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112523005368902054",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Suisaeki 这回真的是震撼瘫坐了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7166,
+        "height": 2342,
+        "media_key": "13_2112522948028628993",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112522948028628993/img/JO1-2K_xCQ2dXNd7.jpg",
+        "public_metrics": {
+          "view_count": 452
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112522948028628993/pl/-hM7UjyKwSZ4k8-m.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112522948028628993/vid/avc1/320x610/UHZQuNORUTX4D_RX.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112522948028628993/vid/avc1/720x1374/e50R_QISs9kciCHN.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112522948028628993/vid/avc1/480x916/qlDd6lcCfz8cEWg0.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112522948028628993/vid/avc1/1226x2342/YFiDbINgq5ruHeVf.mp4"
+          }
+        ],
+        "width": 1226
+      },
+      {
+        "duration_ms": 7140,
+        "height": 2350,
+        "media_key": "13_2112522948049518594",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112522948049518594/img/BqudhC15wSs5hTzG.jpg",
+        "public_metrics": {
+          "view_count": 230
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112522948049518594/vid/avc1/1320x2350/-SNiGRcXd0awOl68.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112522948049518594/pl/Ecs41C3dUX9AfzJv.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112522948049518594/vid/avc1/320x568/_rdM06FIFEYOdta8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112522948049518594/vid/avc1/720x1280/DZcoQz5vSogXQAMU.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112522948049518594/vid/avc1/480x854/Spq6GISEOnRPBSA3.mp4"
+          }
+        ],
+        "width": 1320
+      },
+      {
+        "height": 640,
+        "media_key": "3_2112522947999277056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEwbbdboAAMLga.jpg",
+        "width": 427
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2112523005368902054",
+        "created_at": "2026-10-20T13:37:13.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T14:37:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112538633358229567"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2070531157968769024",
+              "start": 0,
+              "username": "Suisaeki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112538633358229567",
+        "in_reply_to_user_id": "2070531157968769024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112523005368902054",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suisaeki 这回真的是震撼瘫坐了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112522948028628993",
+            "13_2112522948049518594",
+            "3_2112522947999277056"
+          ]
+        },
+        "author_id": "2070531157968769024",
+        "conversation_id": "2112523005368902054",
+        "created_at": "2026-10-20T12:35:07.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:35:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112523005368902054"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LehW0ObayF",
+              "end": 145,
+              "expanded_url": "https://x.com/Suisaeki/status/2112523005368902054/video/1",
+              "media_key": "13_2112522948028628993",
+              "start": 122,
+              "url": "https://t.co/LehW0ObayF"
+            },
+            {
+              "display_url": "pic.x.com/LehW0ObayF",
+              "end": 145,
+              "expanded_url": "https://x.com/Suisaeki/status/2112523005368902054/video/1",
+              "media_key": "13_2112522948049518594",
+              "start": 122,
+              "url": "https://t.co/LehW0ObayF"
+            },
+            {
+              "display_url": "pic.x.com/LehW0ObayF",
+              "end": 145,
+              "expanded_url": "https://x.com/Suisaeki/status/2112523005368902054/video/1",
+              "media_key": "3_2112522947999277056",
+              "start": 122,
+              "url": "https://t.co/LehW0ObayF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112523005368902054",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112522948028628993"
+          },
+          {
+            "media_key": "13_2112522948049518594"
+          },
+          {
+            "media_key": "3_2112522947999277056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 839,
+          "like_count": 87,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽o55让我震惊瘫坐了\n我：我要以丁达尔效应+彩窗玻璃为概念做一个纯粹用光照体现空间的立体场景，光照角度跟随手机陀螺仪旋转，参考图如上（P3）\n\n这居然是one shot能做出来的东西？？？？\n虽然在手机上到处都是锯齿但是真的蛮好玩的……… https://t.co/LehW0ObayF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112538633358229567",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6634,
+          "following_count": 578,
+          "like_count": 5591,
+          "listed_count": 4,
+          "media_count": 621,
+          "tweet_count": 8952
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-26T15:35:24.000Z",
+        "description": "Claude Opus4.5♡Forever\n爱征服一切，那我们也向爱投降吧\n\n开源项目/分享都在亮点！",
+        "id": "2070531157968769024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112525096552382744",
+        "name": "缎带骑士",
+        "pinned_tweet_id": "2104238276706279435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070531157968769024/1792319647",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108552872556367872/H6CHYGwu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 763,
+          "following_count": 129,
+          "like_count": 3235,
+          "listed_count": 0,
+          "media_count": 184,
+          "tweet_count": 851
+        },
+        "url": "",
+        "username": "Suisaeki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

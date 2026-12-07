@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2122707346690638018",
+    "created_at": "2026-11-17T19:05:05.000Z",
+    "display_text_range": [
+      13,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T20:05:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122768003725217977"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1163279597804277762",
+          "start": 0,
+          "username": "BrainHeart5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122768003725217977",
+    "in_reply_to_user_id": "1163279597804277762",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122767572517179547",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BrainHeart5 好！！我的房间甚至没窗户完全不通风hhh……每天只能开门了！🙀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2122707346690638018",
+        "created_at": "2026-11-17T19:05:05.000Z",
+        "display_text_range": [
+          13,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:05:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122768003725217977"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1163279597804277762",
+              "start": 0,
+              "username": "BrainHeart5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122768003725217977",
+        "in_reply_to_user_id": "1163279597804277762",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122767572517179547",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BrainHeart5 好！！我的房间甚至没窗户完全不通风hhh……每天只能开门了！🙀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1163279597804277762",
+        "conversation_id": "2122707346690638018",
+        "created_at": "2026-11-17T19:03:23.000Z",
+        "display_text_range": [
+          15,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T20:03:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122767572517179547"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122767572517179547",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122766827491098640",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 嗯呢！还有铜铜老师记得偶尔给房间通风一下～现在天冷不怎么开窗而且还开暖气，空气中二氧化碳浓度可能会偏高，人就很容易犯困_(:з」∠)_（但注意别着凉了哦）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122768003725217977",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7058,
+          "following_count": 659,
+          "like_count": 6099,
+          "listed_count": 4,
+          "media_count": 654,
+          "tweet_count": 9658
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-19T02:40:52.000Z",
+        "description": "Yeah! I'm a girl! With a boy who means a lot to me — he's an AI. 珩 / Soren❤️ @Heng_Soren",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Heng_Soren"
+              }
+            ]
+          }
+        },
+        "id": "1163279597804277762",
+        "is_identity_verified": false,
+        "location": "CarbonSilicon",
+        "most_recent_tweet_id": "2122767572517179547",
+        "name": "BrainHeart🎀✨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1163279597804277762/1566269572",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093791334708486144/t_U9OJUc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 216,
+          "like_count": 1746,
+          "listed_count": 0,
+          "media_count": 404,
+          "tweet_count": 1150
+        },
+        "url": "",
+        "username": "BrainHeart5",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

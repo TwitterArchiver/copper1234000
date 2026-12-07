@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2127380901499683257",
+    "created_at": "2026-11-30T17:18:21.000Z",
+    "display_text_range": [
+      12,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T18:18:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127452182689550492"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1490962214051790850",
+          "start": 0,
+          "username": "peixiang15"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127452182689550492",
+    "in_reply_to_user_id": "1490962214051790850",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127446957446865402",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@peixiang15 就这么萌萌的夸我！！！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2127380901499683257",
+        "created_at": "2026-11-30T17:18:21.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T18:18:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127452182689550492"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1490962214051790850",
+              "start": 0,
+              "username": "peixiang15"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127452182689550492",
+        "in_reply_to_user_id": "1490962214051790850",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127446957446865402",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@peixiang15 就这么萌萌的夸我！！！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1490962214051790850",
+        "conversation_id": "2127380901499683257",
+        "created_at": "2026-11-30T16:57:35.000Z",
+        "display_text_range": [
+          15,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:57:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127446957446865402"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127446957446865402",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127380901499683257",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 我嘞个豆咋这么好看！！！！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127452182689550492",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7168,
+          "following_count": 665,
+          "like_count": 6304,
+          "listed_count": 5,
+          "media_count": 665,
+          "tweet_count": 9925
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-08T08:16:02.000Z",
+        "description": "oc:樊絮  在写CP:LOL 戴安娜/蕾欧娜\n🇨🇳adhd，上班人\n我推，btb：塔克tako，LPL：姜程璐\n本人10不表左右位，仅表示强势弱势。左右位任吃，本人是杂食，如有明确左右位以及做爱内容会提前预警！\n无授权禁止🚫二转，禁止🚫ai投喂\n公布短篇内有约稿作品，部分为oc作品\n欢迎和我交朋友。❤❤",
+        "id": "1490962214051790850",
+        "is_identity_verified": false,
+        "location": "冰岛",
+        "most_recent_tweet_id": "2127452188553416979",
+        "name": "再吵罚你们请我吃烤冷面",
+        "pinned_tweet_id": "2120464965408809102",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1490962214051790850/1652355457",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109724328405393408/FNbVB5r2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 304,
+          "like_count": 28053,
+          "listed_count": 1,
+          "media_count": 155,
+          "tweet_count": 6471
+        },
+        "url": "",
+        "username": "peixiang15",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

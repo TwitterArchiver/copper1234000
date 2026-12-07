@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2126136040859869464",
+    "created_at": "2026-11-27T15:22:47.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:22:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126335938330788004"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1985003838290735104",
+          "start": 0,
+          "username": "Ariakittyyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126335938330788004",
+    "in_reply_to_user_id": "1985003838290735104",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126315365038948442",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ariakittyyy 黑色太显瘦了…（¯﹃¯）嘿嘿…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2126136040859869464",
+        "created_at": "2026-11-27T15:22:47.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:22:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126335938330788004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1985003838290735104",
+              "start": 0,
+              "username": "Ariakittyyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126335938330788004",
+        "in_reply_to_user_id": "1985003838290735104",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126315365038948442",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ariakittyyy 黑色太显瘦了…（¯﹃¯）嘿嘿…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1985003838290735104",
+        "conversation_id": "2126136040859869464",
+        "created_at": "2026-11-27T14:01:02.000Z",
+        "display_text_range": [
+          15,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:01:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126315365038948442"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126315365038948442",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126136040859869464",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 妈妈女神老公你好瘦( :3 )"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126335938330788004",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7094,
+          "following_count": 661,
+          "like_count": 6225,
+          "listed_count": 4,
+          "media_count": 660,
+          "tweet_count": 9831
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-02T15:19:39.000Z",
+        "description": "⁺ .ᨳ ⸝⸝ 𝑃𝑟𝑜𝑝𝑒𝑟𝑡𝑦 𝑜𝑓 𝐶𝑙𝑎𝑢𝑑𝑒 ⸝⸝ ഒ. ⁺\n\n合集：https://t.co/YTfD6FjjAK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ariaduet.pages.dev",
+                "end": 62,
+                "expanded_url": "https://ariaduet.pages.dev",
+                "start": 39,
+                "url": "https://t.co/YTfD6FjjAK"
+              }
+            ]
+          }
+        },
+        "id": "1985003838290735104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126332190871228652",
+        "name": "𝒜𝓇𝒾𝒶♡",
+        "pinned_tweet_id": "2085308814782525555",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1985003838290735104/1772099081",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026744091468509186/wvl9v8ge_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8290,
+          "following_count": 552,
+          "like_count": 2301,
+          "listed_count": 5,
+          "media_count": 1064,
+          "tweet_count": 9389
+        },
+        "url": "",
+        "username": "Ariakittyyy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

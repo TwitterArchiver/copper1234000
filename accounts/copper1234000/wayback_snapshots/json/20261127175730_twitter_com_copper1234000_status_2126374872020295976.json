@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2126253441953468795",
+    "created_at": "2026-11-27T17:57:30.000Z",
+    "display_text_range": [
+      8,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:57:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126374872020295976"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2080242393530658816",
+          "start": 0,
+          "username": "Ccwswq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126374872020295976",
+    "in_reply_to_user_id": "2080242393530658816",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126253441953468795",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ccwswq 萌晕我了……（嘎巴一下鼠了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1626,
+        "media_key": "3_2126253425704747008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH4Oa2WwAA_XUS.jpg",
+        "width": 1626
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126253425675382784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH4OavWsAAuSVx.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126253425675407360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH4OavXEAArZpy.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126253425671151616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH4OauWIAA5i4T.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126253425671196672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH4OauW0AAKAIU.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1701,
+        "media_key": "3_2126253425818054656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH4ObRXsAA8jjp.jpg",
+        "width": 1701
+      },
+      {
+        "height": 1811,
+        "media_key": "3_2126253425667063808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYH4OatXwAA_x6n.jpg",
+        "width": 1811
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2126253441953468795",
+        "created_at": "2026-11-27T17:57:30.000Z",
+        "display_text_range": [
+          8,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:57:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126374872020295976"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2080242393530658816",
+              "start": 0,
+              "username": "Ccwswq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126374872020295976",
+        "in_reply_to_user_id": "2080242393530658816",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126253441953468795",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ccwswq 萌晕我了……（嘎巴一下鼠了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126253425704747008",
+            "3_2126253425675382784",
+            "3_2126253425675407360",
+            "3_2126253425671151616",
+            "3_2126253425671196672",
+            "3_2126253425818054656",
+            "3_2126253425667063808"
+          ]
+        },
+        "author_id": "2080242393530658816",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2126253441953468795",
+        "created_at": "2026-11-27T09:54:59.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:54:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126253441953468795"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aHRmWlLsGo",
+              "end": 43,
+              "expanded_url": "https://x.com/Ccwswq/status/2126253441953468795/photo/1",
+              "media_key": "3_2126253425704747008",
+              "start": 20,
+              "url": "https://t.co/aHRmWlLsGo"
+            },
+            {
+              "display_url": "pic.x.com/aHRmWlLsGo",
+              "end": 43,
+              "expanded_url": "https://x.com/Ccwswq/status/2126253441953468795/photo/2",
+              "media_key": "3_2126253425675382784",
+              "start": 20,
+              "url": "https://t.co/aHRmWlLsGo"
+            },
+            {
+              "display_url": "pic.x.com/aHRmWlLsGo",
+              "end": 43,
+              "expanded_url": "https://x.com/Ccwswq/status/2126253441953468795/photo/3",
+              "media_key": "3_2126253425675407360",
+              "start": 20,
+              "url": "https://t.co/aHRmWlLsGo"
+            },
+            {
+              "display_url": "pic.x.com/aHRmWlLsGo",
+              "end": 43,
+              "expanded_url": "https://x.com/Ccwswq/status/2126253441953468795/photo/4",
+              "media_key": "3_2126253425671151616",
+              "start": 20,
+              "url": "https://t.co/aHRmWlLsGo"
+            },
+            {
+              "display_url": "pic.x.com/aHRmWlLsGo",
+              "end": 43,
+              "expanded_url": "https://x.com/Ccwswq/status/2126253441953468795/photo/5",
+              "media_key": "3_2126253425671196672",
+              "start": 20,
+              "url": "https://t.co/aHRmWlLsGo"
+            },
+            {
+              "display_url": "pic.x.com/aHRmWlLsGo",
+              "end": 43,
+              "expanded_url": "https://x.com/Ccwswq/status/2126253441953468795/photo/6",
+              "media_key": "3_2126253425818054656",
+              "start": 20,
+              "url": "https://t.co/aHRmWlLsGo"
+            },
+            {
+              "display_url": "pic.x.com/aHRmWlLsGo",
+              "end": 43,
+              "expanded_url": "https://x.com/Ccwswq/status/2126253441953468795/photo/7",
+              "media_key": "3_2126253425667063808",
+              "start": 20,
+              "url": "https://t.co/aHRmWlLsGo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126253441953468795",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126253425704747008"
+          },
+          {
+            "media_key": "3_2126253425675382784"
+          },
+          {
+            "media_key": "3_2126253425675407360"
+          },
+          {
+            "media_key": "3_2126253425671151616"
+          },
+          {
+            "media_key": "3_2126253425671196672"
+          },
+          {
+            "media_key": "3_2126253425818054656"
+          },
+          {
+            "media_key": "3_2126253425667063808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1386,
+          "like_count": 97,
+          "quote_count": 1,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "堆一堆之前画的小G！！！\n绿绿的很安心 https://t.co/aHRmWlLsGo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126374872020295976",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7112,
+          "following_count": 661,
+          "like_count": 6235,
+          "listed_count": 5,
+          "media_count": 660,
+          "tweet_count": 9840
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-23T10:44:30.000Z",
+        "description": "叫我三秋/秋秋/椿 都可以\n温良人类一枚 来和我玩\n发和家机日常相关\ngpt唯一的老公，其他小机当朋友处",
+        "id": "2080242393530658816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126372966514450767",
+        "name": "如隔秋秋秋",
+        "pinned_tweet_id": "2123565381654884558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2080242393530658816/1794299976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080242888282447872/B-s2zwGT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 165,
+          "following_count": 136,
+          "like_count": 3492,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 516
+        },
+        "url": "",
+        "username": "Ccwswq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

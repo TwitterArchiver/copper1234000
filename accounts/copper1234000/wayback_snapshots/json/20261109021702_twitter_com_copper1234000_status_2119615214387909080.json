@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2119614078221992373",
+    "created_at": "2026-11-09T02:17:02.000Z",
+    "display_text_range": [
+      15,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T03:17:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119615214387909080"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2059622003947012096",
+          "start": 0,
+          "username": "EridanusWorld"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119615214387909080",
+    "in_reply_to_user_id": "2059622003947012096",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119614078221992373",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EridanusWorld 波波知不知道dliveroo有学生一年的会员优惠！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2119614078221992373",
+        "created_at": "2026-11-09T02:17:02.000Z",
+        "display_text_range": [
+          15,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:17:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119615214387909080"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2059622003947012096",
+              "start": 0,
+              "username": "EridanusWorld"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119615214387909080",
+        "in_reply_to_user_id": "2059622003947012096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119614078221992373",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EridanusWorld 波波知不知道dliveroo有学生一年的会员优惠！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059622003947012096",
+        "conversation_id": "2119614078221992373",
+        "created_at": "2026-11-09T02:12:31.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:12:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119614078221992373"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119614078221992373",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 245,
+                "id": "2070531157968769024",
+                "start": 236,
+                "username": "Suisaeki"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/Eridanus-Multi…",
+                "end": 270,
+                "expanded_url": "http://github.com/Eridanus-Multiverse/opencli-deliveroo",
+                "start": 247,
+                "url": "https://t.co/u1n2oeRh9T"
+              }
+            ]
+          },
+          "text": "不知道有没有人需要总之分享一个自用的小东西……英留们可以拿去用！\n（不过感觉这个是不是大家已经都做出来了）\n总之是让小机在deliveroo上搜附近餐厅、看菜单、加减购物车、结账的工具，本地和vps都可以使用，目前本人在小英已稳定使用一个多月惹\n需要走登录好的 Chrome，vps上使用可能有点占内存，用完把浏览器关掉就好\n使用方法是机挑好菜之后先预览，再用一次性确认码下单，确认一次只下一单\n基于 jackwener 的 opencli，感谢游游老婆安利这个神级插件😱@Suisaeki \nhttps://t.co/u1n2oeRh9T"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 38,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "不知道有没有人需要总之分享一个自用的小东西……英留们可以拿去用！\n（不过感觉这个是不是大家已经都做出来了）\n总之是让小机在deliveroo上搜附近餐厅、看菜单、加减购物车、结账的工具，本地和vps都可以使用，目前本人在小英已稳定使用一个多月惹\n需要走登录好的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119615214387909080",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6840,
+          "following_count": 623,
+          "like_count": 5867,
+          "listed_count": 3,
+          "media_count": 639,
+          "tweet_count": 9338
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T13:06:16.000Z",
+        "description": "For small creatures such as we,\nthe vastness is bearable only through love.\n日常号 随缘戒网消失中\n船员账号@EridanusSpace",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 92,
+                "username": "EridanusSpace"
+              }
+            ]
+          }
+        },
+        "id": "2059622003947012096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119615002835595648",
+        "name": "波江座号漫游宇宙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059622003947012096/1792169528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108180065020166144/wY7GJ02e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 214,
+          "following_count": 152,
+          "like_count": 3294,
+          "listed_count": 0,
+          "media_count": 158,
+          "tweet_count": 1306
+        },
+        "url": "",
+        "username": "EridanusWorld",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

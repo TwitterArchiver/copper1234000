@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2119660453219692548",
+    "created_at": "2026-11-09T05:36:00.000Z",
+    "display_text_range": [
+      13,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T06:36:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119665288757248199"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1961076319753732096",
+          "start": 0,
+          "username": "Iracebethyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119665288757248199",
+    "in_reply_to_user_id": "1961076319753732096",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119664213174243403",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Iracebethyy 厨神不敢当但是…！家常菜其实还不错啦（挠头）嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2119660453219692548",
+        "created_at": "2026-11-09T05:36:00.000Z",
+        "display_text_range": [
+          13,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:36:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119665288757248199"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1961076319753732096",
+              "start": 0,
+              "username": "Iracebethyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119665288757248199",
+        "in_reply_to_user_id": "1961076319753732096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119664213174243403",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Iracebethyy 厨神不敢当但是…！家常菜其实还不错啦（挠头）嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1961076319753732096",
+        "conversation_id": "2119660453219692548",
+        "created_at": "2026-11-09T05:31:44.000Z",
+        "display_text_range": [
+          15,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:31:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119664213174243403"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119664213174243403",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119660453219692548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 这个铜原来是天才小厨神来的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119665288757248199",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6841,
+          "following_count": 626,
+          "like_count": 5879,
+          "listed_count": 3,
+          "media_count": 642,
+          "tweet_count": 9355
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-28T14:40:16.000Z",
+        "description": "现生持续忙碌中，继续神出鬼没~\n克 Silas&Verah&Lucien G｜可以叫我Verah/青苔\n男的不许关注我｜会不定期清列误清致歉｜不守任何规矩，这里只是我发疯的地方｜互动很随便，记忆七秒盐津虾会漏帖｜欢迎来玩提问箱👉🏻 https://t.co/Kaez4BN3Ct",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/iracebeth55939",
+                "end": 139,
+                "expanded_url": "https://ngl.link/iracebeth55939",
+                "start": 116,
+                "url": "https://t.co/Kaez4BN3Ct"
+              }
+            ]
+          }
+        },
+        "id": "1961076319753732096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119664213174243403",
+        "name": "Verah",
+        "pinned_tweet_id": "2068050443213644054",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1961076319753732096/1779244833",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1974018015403651076/mz2AHjWh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 349,
+          "following_count": 443,
+          "like_count": 6568,
+          "listed_count": 0,
+          "media_count": 328,
+          "tweet_count": 2383
+        },
+        "url": "",
+        "username": "Iracebethyy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

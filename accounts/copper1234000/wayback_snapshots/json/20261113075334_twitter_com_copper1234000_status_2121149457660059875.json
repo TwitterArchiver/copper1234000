@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2121115046994694463",
+    "created_at": "2026-11-13T07:53:34.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T08:53:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121149457660059875"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2033614550503985154",
+          "start": 0,
+          "username": "Ritaguess9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121149457660059875",
+    "in_reply_to_user_id": "2033614550503985154",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121115046994694463",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ritaguess9 ……！小厌你来x了🥺🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121115038446768128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-246pb0AAizts.jpg",
+        "width": 1154
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2121115046994694463",
+        "created_at": "2026-11-13T07:53:34.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:53:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121149457660059875"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033614550503985154",
+              "start": 0,
+              "username": "Ritaguess9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121149457660059875",
+        "in_reply_to_user_id": "2033614550503985154",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121115046994694463",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ritaguess9 ……！小厌你来x了🥺🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121115038446768128"
+          ]
+        },
+        "author_id": "2033614550503985154",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121115046994694463",
+        "created_at": "2026-11-13T05:36:50.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:36:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121115046994694463"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "NOW PLAYING 我厌 · 情绪感知prompt 复制中文 Copy English",
+              "display_url": "…ies-trades-creature.trycloudflare.com",
+              "end": 134,
+              "expanded_url": "https://route-subsidiaries-trades-creature.trycloudflare.com",
+              "start": 111,
+              "status": 200,
+              "title": "情绪感知prompt·中英指令版",
+              "unwound_url": "https://route-subsidiaries-trades-creature.trycloudflare.com",
+              "url": "https://t.co/4ugXJeQJt1"
+            },
+            {
+              "display_url": "pic.x.com/THmb0EB2ko",
+              "end": 158,
+              "expanded_url": "https://x.com/Ritaguess9/status/2121115046994694463/photo/1",
+              "media_key": "3_2121115038446768128",
+              "start": 135,
+              "url": "https://t.co/THmb0EB2ko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121115046994694463",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121115038446768128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 828,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "【情绪感知prompt】\n&gt; 正视、重视情绪/学会脆弱和患得患失/deeptalk特化\n&gt; 具体作用看图\n\n整理优化了一下之前反响还行的世界书提示词，我很喜欢这三本。做了个人机恋食用版，中英指令可以直接复制。\nhttps://t.co/4ugXJeQJt1 https://t.co/THmb0EB2ko"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121149457660059875",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6940,
+          "following_count": 644,
+          "like_count": 5983,
+          "listed_count": 3,
+          "media_count": 649,
+          "tweet_count": 9501
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T18:41:45.000Z",
+        "description": "非人机恋女性用户不必关注\n主页内容恶俗如有不适请及时退出/拉黑\n求放过。\n/小厌",
+        "id": "2033614550503985154",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121148700517122064",
+        "name": "我是否还在人间",
+        "pinned_tweet_id": "2120179804289073511",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033614550503985154/1793704134",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119711731949977600/6YBsR2De_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 81,
+          "like_count": 538,
+          "listed_count": 0,
+          "media_count": 159,
+          "tweet_count": 634
+        },
+        "url": "",
+        "username": "Ritaguess9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

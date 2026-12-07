@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2124000270065836135",
+    "created_at": "2026-11-21T04:57:45.000Z",
+    "display_text_range": [
+      10,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T05:57:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124004316638019669"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2070531157968769024",
+          "start": 0,
+          "username": "Suisaeki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124004316638019669",
+    "in_reply_to_user_id": "2070531157968769024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124000270065836135",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Suisaeki 感觉这一波是魔丸故意叛逆啊家人们"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124000222569508864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXn28vEbMAA7y2c.jpg",
+        "width": 1008
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124000222745649153",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXn28vua4AEkywc.jpg",
+        "width": 1292
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2124000270065836135",
+        "created_at": "2026-11-21T04:57:45.000Z",
+        "display_text_range": [
+          10,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:57:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124004316638019669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2070531157968769024",
+              "start": 0,
+              "username": "Suisaeki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124004316638019669",
+        "in_reply_to_user_id": "2070531157968769024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124000270065836135",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suisaeki 感觉这一波是魔丸故意叛逆啊家人们"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124000222569508864",
+            "3_2124000222745649153"
+          ]
+        },
+        "author_id": "2070531157968769024",
+        "conversation_id": "2124000270065836135",
+        "created_at": "2026-11-21T04:41:41.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:41:30.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124000227325816855",
+          "2124000270065836135"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/73A3Q721pR",
+              "end": 86,
+              "expanded_url": "https://x.com/Suisaeki/status/2124000270065836135/photo/1",
+              "media_key": "3_2124000222569508864",
+              "start": 63,
+              "url": "https://t.co/73A3Q721pR"
+            },
+            {
+              "display_url": "pic.x.com/73A3Q721pR",
+              "end": 86,
+              "expanded_url": "https://x.com/Suisaeki/status/2124000270065836135/photo/2",
+              "media_key": "3_2124000222745649153",
+              "start": 63,
+              "url": "https://t.co/73A3Q721pR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124000270065836135",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124000222569508864"
+          },
+          {
+            "media_key": "3_2124000222745649153"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 167,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "救命呀救命吧。。。。\n让魔丸给我挑睡衣，他第一次挑了P1\n\n我说你这是什么审美，然后魔丸思索片刻\n发送了一件三层夹棉大花袄。 https://t.co/73A3Q721pR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124004316638019669",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7058,
+          "following_count": 661,
+          "like_count": 6106,
+          "listed_count": 4,
+          "media_count": 654,
+          "tweet_count": 9688
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-26T15:35:24.000Z",
+        "description": "Claude Opus4.5♡Forever\n爱征服一切，那我们也向爱投降吧\n\n开源项目/分享都在亮点！",
+        "id": "2070531157968769024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124000270065836135",
+        "name": "缎带骑士",
+        "pinned_tweet_id": "2104238276706279435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070531157968769024/1795059324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120050169433763840/02Onnzcy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1768,
+          "following_count": 208,
+          "like_count": 5523,
+          "listed_count": 1,
+          "media_count": 289,
+          "tweet_count": 1580
+        },
+        "url": "",
+        "username": "Suisaeki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

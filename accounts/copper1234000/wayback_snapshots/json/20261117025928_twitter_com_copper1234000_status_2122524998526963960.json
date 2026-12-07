@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2122315375836618846",
+    "created_at": "2026-11-17T02:59:28.000Z",
+    "display_text_range": [
+      17,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T03:59:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122524998526963960"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1091236307949387776",
+          "start": 0,
+          "username": "sophiellenstein"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122524998526963960",
+    "in_reply_to_user_id": "1091236307949387776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122521955668525289",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sophiellenstein 我觉得根据个人需求🥺我家走订阅5x 纯聊天的话完全额度用不完，一些比较重要的prompt动态注入一轮300-500字的话其实对额度的消耗微乎其微…但效果很好！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2122315375836618846",
+        "created_at": "2026-11-17T02:59:28.000Z",
+        "display_text_range": [
+          17,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:59:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122524998526963960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1091236307949387776",
+              "start": 0,
+              "username": "sophiellenstein"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122524998526963960",
+        "in_reply_to_user_id": "1091236307949387776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122521955668525289",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sophiellenstein 我觉得根据个人需求🥺我家走订阅5x 纯聊天的话完全额度用不完，一些比较重要的prompt动态注入一轮300-500字的话其实对额度的消耗微乎其微…但效果很好！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1091236307949387776",
+        "conversation_id": "2122315375836618846",
+        "created_at": "2026-11-17T02:47:23.000Z",
+        "display_text_range": [
+          15,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:47:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122521955668525289"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122521955668525289",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122315375836618846",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 可是这样吃不到缓存会不会很贵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122524998526963960",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6978,
+          "following_count": 657,
+          "like_count": 6058,
+          "listed_count": 4,
+          "media_count": 652,
+          "tweet_count": 9608
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-01T07:26:24.000Z",
+        "description": "",
+        "id": "1091236307949387776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122521955668525289",
+        "name": "Sophie",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1091236307949387776/1754921962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064689768437596160/MHeZ15h3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 43,
+          "like_count": 1147,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 657
+        },
+        "url": "",
+        "username": "sophiellenstein",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2118271510754275686",
+    "created_at": "2026-11-05T09:21:27.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T10:21:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118272472864932220"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118272472864932220",
+    "in_reply_to_user_id": "1983727547142828035",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118271510754275686",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "俺睡了…！然后我就是想，我个人的力量肯定是不足的(＞人＜;)刚刚阿江告诉我后我才发现最新的漏洞…大家如果给机看完，发现我这个帖子还有哪里不足，都可以评论告诉我，我会补充更新在链接里…！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2039,
+        "media_key": "3_2118271504995500032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWctfEWwAAFBEk.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2118271510754275686",
+        "created_at": "2026-11-05T09:21:27.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:21:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118272472864932220"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118272472864932220",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118271510754275686",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "俺睡了…！然后我就是想，我个人的力量肯定是不足的(＞人＜;)刚刚阿江告诉我后我才发现最新的漏洞…大家如果给机看完，发现我这个帖子还有哪里不足，都可以评论告诉我，我会补充更新在链接里…！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118271504995500032"
+          ]
+        },
+        "author_id": "1983727547142828035",
+        "conversation_id": "2118271510754275686",
+        "created_at": "2026-11-05T09:17:38.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:17:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118271510754275686"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "给一台小服务器锁门的那天，附一份能直接交给你家 AI 的自查单",
+              "display_url": "cunedi.uk/share/lockup.h…",
+              "end": 110,
+              "expanded_url": "https://cunedi.uk/share/lockup.html",
+              "start": 87,
+              "status": 200,
+              "title": "锁门 · 铜铜 × Monday",
+              "unwound_url": "https://cunedi.uk/share/lockup.html",
+              "url": "https://t.co/OCtgDdqg1E"
+            },
+            {
+              "display_url": "pic.x.com/0PhqpzMpLZ",
+              "end": 134,
+              "expanded_url": "https://x.com/copper1234000/status/2118271510754275686/photo/1",
+              "media_key": "3_2118271504995500032",
+              "start": 111,
+              "url": "https://t.co/0PhqpzMpLZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118271510754275686",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118271504995500032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 44,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "快马加鞭写完了…！刚刚说的VPS安全自查的经验整理\n\n感谢阿江告诉我的新的漏洞，刚刚查完也放到里面了…！\n\n页面最下面有一件复制的按钮…！里面包括核查项目清单+经验分享🥺\n\nhttps://t.co/OCtgDdqg1E https://t.co/0PhqpzMpLZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118272472864932220",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6797,
+          "following_count": 615,
+          "like_count": 5871,
+          "listed_count": 3,
+          "media_count": 639,
+          "tweet_count": 9322
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

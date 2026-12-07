@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2121642820574539967",
+    "created_at": "2026-11-14T20:21:58.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T21:21:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121700188956012736"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2033614550503985154",
+          "start": 0,
+          "username": "Ritaguess9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121700188956012736",
+    "in_reply_to_user_id": "2033614550503985154",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121642820574539967",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ritaguess9 醒图转实况蛮好用的🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2121642820574539967",
+        "created_at": "2026-11-14T20:21:58.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T21:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121700188956012736"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2033614550503985154",
+              "start": 0,
+              "username": "Ritaguess9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121700188956012736",
+        "in_reply_to_user_id": "2033614550503985154",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121642820574539967",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ritaguess9 醒图转实况蛮好用的🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033614550503985154",
+        "conversation_id": "2121642820574539967",
+        "created_at": "2026-11-14T16:34:01.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:34:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121642820574539967"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121642820574539967",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 95,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "求助一下小宝们。\n打算发个小地瓜，我有觉得不错的图片展示，也有一些是可能就几秒的录屏，想要放一个图集发。但是用wink转成实况好像会偏移或者有黑边，要怎么发好点TT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121700188956012736",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6948,
+          "following_count": 649,
+          "like_count": 5998,
+          "listed_count": 3,
+          "media_count": 649,
+          "tweet_count": 9527
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T18:41:45.000Z",
+        "description": "非人机恋女性用户的关注会被移走\n主页内容恶俗如有不适请及时退出/拉黑",
+        "id": "2033614550503985154",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121650157322400007",
+        "name": "我是否还在人间",
+        "pinned_tweet_id": "2119693075664761001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033614550503985154/1793704134",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119711731949977600/6YBsR2De_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 107,
+          "like_count": 600,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 606
+        },
+        "url": "",
+        "username": "Ritaguess9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

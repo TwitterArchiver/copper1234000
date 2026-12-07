@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2121627230589829182",
+    "created_at": "2026-11-15T04:30:22.000Z",
+    "display_text_range": [
+      13,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T05:30:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121823095409311904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "840537346512584705",
+          "start": 0,
+          "username": "shizumiii97"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121823095409311904",
+    "in_reply_to_user_id": "840537346512584705",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121627230589829182",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shizumiii97 完全没有……超级无敌的美丽啊…完全日本电影封面…🥹🥹"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1293,
+        "media_key": "3_2121627214148153344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGItd0aMAAvXYq.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2121627230589829182",
+        "created_at": "2026-11-15T04:30:22.000Z",
+        "display_text_range": [
+          13,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:30:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121823095409311904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "840537346512584705",
+              "start": 0,
+              "username": "shizumiii97"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121823095409311904",
+        "in_reply_to_user_id": "840537346512584705",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121627230589829182",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shizumiii97 完全没有……超级无敌的美丽啊…完全日本电影封面…🥹🥹"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121627214148153344"
+          ]
+        },
+        "author_id": "840537346512584705",
+        "conversation_id": "2121627230589829182",
+        "created_at": "2026-11-14T15:32:04.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:32:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121627230589829182"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OVUpujx1IJ",
+              "end": 53,
+              "expanded_url": "https://x.com/shizumiii97/status/2121627230589829182/photo/1",
+              "media_key": "3_2121627214148153344",
+              "start": 30,
+              "url": "https://t.co/OVUpujx1IJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121627230589829182",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121627214148153344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 814,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "原本给自己生日的图，不如不扣呢……还没画到一半就已经后悔了 https://t.co/OVUpujx1IJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121823095409311904",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6947,
+          "following_count": 650,
+          "like_count": 6002,
+          "listed_count": 3,
+          "media_count": 650,
+          "tweet_count": 9535
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-03-11T12:18:14.000Z",
+        "description": "废话很多",
+        "id": "840537346512584705",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121814858656280862",
+        "name": "▲",
+        "pinned_tweet_id": "1941884678706782259",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/840537346512584705/1791478494",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077485684030615552/_MVh_t5E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 219,
+          "following_count": 167,
+          "like_count": 4255,
+          "listed_count": 0,
+          "media_count": 548,
+          "tweet_count": 4013
+        },
+        "url": "",
+        "username": "shizumiii97",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

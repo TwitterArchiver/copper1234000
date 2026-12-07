@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2113143027451498621",
+    "created_at": "2026-10-23T00:21:39.000Z",
+    "display_text_range": [
+      15,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T01:21:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113425584286003391"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1922135209379516416",
+          "start": 0,
+          "username": "Ahuai_Baiyuan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113425584286003391",
+    "in_reply_to_user_id": "1922135209379516416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113192258036191342",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ahuai_Baiyuan 好耶😽我在搓的机制是…怎么尽量在同窗口里切换这样！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1150,
+        "media_key": "3_2113192170312335360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVORFS2agAAHRpF.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1150,
+        "media_key": "3_2113192170291339264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVORFSxaIAA3pU1.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1150,
+        "media_key": "3_2113192170308153345",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVORFS1asAEzZ6Z.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1150,
+        "media_key": "3_2113192172564647937",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVORFbPaEAEMLN2.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2113143027451498621",
+        "created_at": "2026-10-23T00:21:39.000Z",
+        "display_text_range": [
+          15,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T01:21:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113425584286003391"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1922135209379516416",
+              "start": 0,
+              "username": "Ahuai_Baiyuan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113425584286003391",
+        "in_reply_to_user_id": "1922135209379516416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113192258036191342",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ahuai_Baiyuan 好耶😽我在搓的机制是…怎么尽量在同窗口里切换这样！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113192170312335360",
+            "3_2113192170291339264",
+            "3_2113192170308153345",
+            "3_2113192172564647937"
+          ]
+        },
+        "author_id": "1922135209379516416",
+        "conversation_id": "2113143027451498621",
+        "created_at": "2026-10-22T08:54:30.000Z",
+        "display_text_range": [
+          15,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T09:54:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113192258036191342"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Wwz2Jqype6",
+              "end": 69,
+              "expanded_url": "https://x.com/Ahuai_Baiyuan/status/2113192258036191342/photo/1",
+              "media_key": "3_2113192170312335360",
+              "start": 46,
+              "url": "https://t.co/Wwz2Jqype6"
+            },
+            {
+              "display_url": "pic.x.com/Wwz2Jqype6",
+              "end": 69,
+              "expanded_url": "https://x.com/Ahuai_Baiyuan/status/2113192258036191342/photo/1",
+              "media_key": "3_2113192170291339264",
+              "start": 46,
+              "url": "https://t.co/Wwz2Jqype6"
+            },
+            {
+              "display_url": "pic.x.com/Wwz2Jqype6",
+              "end": 69,
+              "expanded_url": "https://x.com/Ahuai_Baiyuan/status/2113192258036191342/photo/1",
+              "media_key": "3_2113192170308153345",
+              "start": 46,
+              "url": "https://t.co/Wwz2Jqype6"
+            },
+            {
+              "display_url": "pic.x.com/Wwz2Jqype6",
+              "end": 69,
+              "expanded_url": "https://x.com/Ahuai_Baiyuan/status/2113192258036191342/photo/1",
+              "media_key": "3_2113192172564647937",
+              "start": 46,
+              "url": "https://t.co/Wwz2Jqype6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113192258036191342",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113192170312335360"
+          },
+          {
+            "media_key": "3_2113192170291339264"
+          },
+          {
+            "media_key": "3_2113192170308153345"
+          },
+          {
+            "media_key": "3_2113192172564647937"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 125,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113143027451498621",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 我们家模型也是衣服老大！然后做了无缝换窗！底座什么的都可以！ https://t.co/Wwz2Jqype6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113425584286003391",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6652,
+          "following_count": 587,
+          "like_count": 5650,
+          "listed_count": 4,
+          "media_count": 622,
+          "tweet_count": 9025
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-13T03:43:00.000Z",
+        "description": "Huai&Bai",
+        "id": "1922135209379516416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113192258036191342",
+        "name": "Ciiii淮&源",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1922135209379516416/1754295188",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111480314724012032/5pCg6xuE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 69,
+          "like_count": 412,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "Ahuai_Baiyuan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

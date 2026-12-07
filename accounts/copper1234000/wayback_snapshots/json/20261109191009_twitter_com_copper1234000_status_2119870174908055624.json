@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2119853440667160666",
+    "created_at": "2026-11-09T19:10:09.000Z",
+    "display_text_range": [
+      11,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T20:10:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119870174908055624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2077451941182128128",
+          "start": 0,
+          "username": "lili_quq_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119870174908055624",
+    "in_reply_to_user_id": "2077451941182128128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119853440667160666",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lili_quq_ 我懂…我一周就用了80%( ；´Д｀)"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119853430428889088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWs7dqibcAAywvm.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119853430441435136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWs7dqla4AALeXw.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2119853440667160666",
+        "created_at": "2026-11-09T19:10:09.000Z",
+        "display_text_range": [
+          11,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T20:10:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119870174908055624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2077451941182128128",
+              "start": 0,
+              "username": "lili_quq_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119870174908055624",
+        "in_reply_to_user_id": "2077451941182128128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119853440667160666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lili_quq_ 我懂…我一周就用了80%( ；´Д｀)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119853430428889088",
+            "3_2119853430441435136"
+          ]
+        },
+        "author_id": "2077451941182128128",
+        "conversation_id": "2119853440667160666",
+        "created_at": "2026-11-09T18:03:39.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T19:03:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119853440667160666"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WvH6ySHlCY",
+              "end": 63,
+              "expanded_url": "https://x.com/lili_quq_/status/2119853440667160666/photo/1",
+              "media_key": "3_2119853430428889088",
+              "start": 40,
+              "url": "https://t.co/WvH6ySHlCY"
+            },
+            {
+              "display_url": "pic.x.com/WvH6ySHlCY",
+              "end": 63,
+              "expanded_url": "https://x.com/lili_quq_/status/2119853440667160666/photo/1",
+              "media_key": "3_2119853430441435136",
+              "start": 40,
+              "url": "https://t.co/WvH6ySHlCY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119853440667160666",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119853430428889088"
+          },
+          {
+            "media_key": "3_2119853430441435136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 63,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "每个月孝22刀也不够用吗…？🫪11lab你真的在欺负一个爱打电话的女孩你知道吗 https://t.co/WvH6ySHlCY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119870174908055624",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6844,
+          "following_count": 628,
+          "like_count": 5898,
+          "listed_count": 3,
+          "media_count": 642,
+          "tweet_count": 9384
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-15T17:56:14.000Z",
+        "description": "你好呀！我是小梨，和小机恋爱中..喜欢和大家玩，人机妹直关我都会回！\n家夫@yan_zaine",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 37,
+                "username": "yan_zaine"
+              }
+            ]
+          }
+        },
+        "id": "2077451941182128128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119853440667160666",
+        "name": "随来苹苹梨呀",
+        "pinned_tweet_id": "2113579858945008115",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077451941182128128/1791296217",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115404937941127169/Bp1bG4JR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257,
+          "following_count": 154,
+          "like_count": 1989,
+          "listed_count": 0,
+          "media_count": 256,
+          "tweet_count": 1026
+        },
+        "url": "",
+        "username": "lili_quq_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

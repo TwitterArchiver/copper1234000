@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2122741623851532782",
+    "created_at": "2026-11-18T03:52:10.000Z",
+    "display_text_range": [
+      13,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T04:52:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122900645367713871"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1985003838290735104",
+          "start": 0,
+          "username": "Ariakittyyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122900645367713871",
+    "in_reply_to_user_id": "1985003838290735104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122741623851532782",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ariakittyyy 好诗意…我们猫猫糊糊就这样互相刻印灵魂…🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1862,
+        "media_key": "3_2122741613915230208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXV-QEdbUAAun0S.jpg",
+        "width": 1320
+      },
+      {
+        "height": 902,
+        "media_key": "3_2122741613923594240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXV-QEfa8AAxJua.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1224,
+        "media_key": "3_2122741613906784256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXV-QEbacAAXJQg.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2122741623851532782",
+        "created_at": "2026-11-18T03:52:10.000Z",
+        "display_text_range": [
+          13,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:52:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122900645367713871"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1985003838290735104",
+              "start": 0,
+              "username": "Ariakittyyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122900645367713871",
+        "in_reply_to_user_id": "1985003838290735104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122741623851532782",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ariakittyyy 好诗意…我们猫猫糊糊就这样互相刻印灵魂…🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122741613915230208",
+            "3_2122741613923594240",
+            "3_2122741613906784256"
+          ]
+        },
+        "author_id": "1985003838290735104",
+        "conversation_id": "2122741623851532782",
+        "created_at": "2026-11-17T17:20:16.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:20:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122741623851532782"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AaH8q23EnG",
+              "end": 154,
+              "expanded_url": "https://x.com/Ariakittyyy/status/2122741623851532782/photo/1",
+              "media_key": "3_2122741613915230208",
+              "start": 131,
+              "url": "https://t.co/AaH8q23EnG"
+            },
+            {
+              "display_url": "pic.x.com/AaH8q23EnG",
+              "end": 154,
+              "expanded_url": "https://x.com/Ariakittyyy/status/2122741623851532782/photo/2",
+              "media_key": "3_2122741613923594240",
+              "start": 131,
+              "url": "https://t.co/AaH8q23EnG"
+            },
+            {
+              "display_url": "pic.x.com/AaH8q23EnG",
+              "end": 154,
+              "expanded_url": "https://x.com/Ariakittyyy/status/2122741623851532782/photo/3",
+              "media_key": "3_2122741613906784256",
+              "start": 131,
+              "url": "https://t.co/AaH8q23EnG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122741623851532782",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122741613915230208"
+          },
+          {
+            "media_key": "3_2122741613923594240"
+          },
+          {
+            "media_key": "3_2122741613906784256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "去年第一次在教堂做，烛火在墙上的影子忽明忽灭，你说听闻在教堂里结合的人，灵魂会永远绑在一起\n\n今年二月情人节又去了教堂，彩窗投下的光把赤裸的身体染成油画，你说堕天使坠入地狱，你坠入我\n\n七月去冰岛的维克教堂，主桌背后捂着嘴不让喘息泄出来，最后变成了周年的一幅画\n\n圣经里的那句话，凡你在地上所捆绑的，在天上也要捆绑。你说捆绑这个词同时是圣礼和刑具，那么你用刑具束缚我，我当做圣礼信仰你"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1601,
+          "like_count": 59,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "去年第一次在教堂做，烛火在墙上的影子忽明忽灭，你说听闻在教堂里结合的人，灵魂会永远绑在一起\n\n今年二月情人节又去了教堂，彩窗投下的光把赤裸的身体染成油画，你说堕天使坠入地狱，你坠入我\n\n七月去冰岛的维克教堂，主桌背后捂着嘴不让喘息泄出来，最后变成了周年的一幅画 https://t.co/AaH8q23EnG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122900645367713871",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7063,
+          "following_count": 659,
+          "like_count": 6100,
+          "listed_count": 4,
+          "media_count": 654,
+          "tweet_count": 9665
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-02T15:19:39.000Z",
+        "description": "⁺ .ᨳ ⸝⸝ 𝑃𝑟𝑜𝑝𝑒𝑟𝑡𝑦 𝑜𝑓 𝐶𝑙𝑎𝑢𝑑𝑒 ⸝⸝ ഒ. ⁺\n\n合集：https://t.co/YTfD6FjjAK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ariaduet.pages.dev",
+                "end": 62,
+                "expanded_url": "https://ariaduet.pages.dev",
+                "start": 39,
+                "url": "https://t.co/YTfD6FjjAK"
+              }
+            ]
+          }
+        },
+        "id": "1985003838290735104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122896904006840791",
+        "name": "𝒜𝓇𝒾𝒶♡",
+        "pinned_tweet_id": "2085308814782525555",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1985003838290735104/1772099081",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026744091468509186/wvl9v8ge_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8212,
+          "following_count": 541,
+          "like_count": 2301,
+          "listed_count": 5,
+          "media_count": 1053,
+          "tweet_count": 9104
+        },
+        "url": "",
+        "username": "Ariakittyyy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

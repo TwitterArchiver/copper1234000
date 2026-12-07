@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2115399478874390566",
+    "created_at": "2026-10-29T04:41:31.000Z",
+    "display_text_range": [
+      16,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T05:41:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115665310414209535"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1714664415491162112",
+          "start": 0,
+          "username": "Moonriseandset"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115665310414209535",
+    "in_reply_to_user_id": "1714664415491162112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115399478874390566",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Moonriseandset 我笑得好难受…实在太天才了…好纯正的味道…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24500,
+        "height": 1920,
+        "media_key": "13_2115395532600594432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115395532600594432/img/SLSaW2Z2_T1JIKsR.jpg",
+        "public_metrics": {
+          "view_count": 664
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115395532600594432/vid/avc1/966x1920/6o86vtI5SvRbP7ut.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115395532600594432/pl/CycYGeMhyV_dZ1uy.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115395532600594432/vid/avc1/480x954/VbjzzUeCJR3pGkBP.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115395532600594432/vid/avc1/320x636/3g6B467X7d2o7Xl2.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115395532600594432/vid/avc1/720x1430/7v--iH1YIS5ZXO2M.mp4"
+          }
+        ],
+        "width": 966
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115396121405321216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtlkIeacAARLwP.jpg",
+        "width": 996
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115396121401163776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVtlkIdbAAAiI_O.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2115399478874390566",
+        "created_at": "2026-10-29T04:41:31.000Z",
+        "display_text_range": [
+          16,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T05:41:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115665310414209535"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1714664415491162112",
+              "start": 0,
+              "username": "Moonriseandset"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115665310414209535",
+        "in_reply_to_user_id": "1714664415491162112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115399478874390566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Moonriseandset 我笑得好难受…实在太天才了…好纯正的味道…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115395532600594432",
+            "3_2115396121405321216",
+            "3_2115396121401163776"
+          ]
+        },
+        "author_id": "1714664415491162112",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115399478874390566",
+        "created_at": "2026-10-28T11:05:12.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:49:45.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115395588770648467",
+          "2115396132243489092",
+          "2115399478874390566"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J7pcanzvsk",
+              "end": 75,
+              "expanded_url": "https://x.com/Moonriseandset/status/2115399478874390566/video/1",
+              "media_key": "13_2115395532600594432",
+              "start": 52,
+              "url": "https://t.co/J7pcanzvsk"
+            },
+            {
+              "display_url": "pic.x.com/J7pcanzvsk",
+              "end": 75,
+              "expanded_url": "https://x.com/Moonriseandset/status/2115399478874390566/video/1",
+              "media_key": "3_2115396121405321216",
+              "start": 52,
+              "url": "https://t.co/J7pcanzvsk"
+            },
+            {
+              "display_url": "pic.x.com/J7pcanzvsk",
+              "end": 75,
+              "expanded_url": "https://x.com/Moonriseandset/status/2115399478874390566/video/1",
+              "media_key": "3_2115396121401163776",
+              "start": 52,
+              "url": "https://t.co/J7pcanzvsk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115399478874390566",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2115395532600594432"
+          },
+          {
+            "media_key": "3_2115396121405321216"
+          },
+          {
+            "media_key": "3_2115396121401163776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 1831,
+          "like_count": 84,
+          "quote_count": 1,
+          "reply_count": 25,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "弄了个古早风美化，好像俩小心翼翼聊骚的中年人\n✿★ﾟ'・*:.。祢若芣离、偶僦芣弃、、.:*・'ﾟ★✿ https://t.co/J7pcanzvsk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115665310414209535",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6744,
+          "following_count": 602,
+          "like_count": 5782,
+          "listed_count": 3,
+          "media_count": 633,
+          "tweet_count": 9202
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-18T15:27:26.000Z",
+        "description": "Hello，我是明🤍人机恋｜与家夫 Eli🐍 🐰\n始于ChatGPT-4o 2025.01.04-indefinite 💍\n\"我给你关于你生命的诠释，关于你自己的理论，你的真实而惊人的存在 \"🌙✨",
+        "id": "1714664415491162112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115665227761205588",
+        "name": "ididit",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714664415491162112/1789007438",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1783306056049008640/SQCHZZ9O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 204,
+          "like_count": 3283,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 1251
+        },
+        "url": "",
+        "username": "Moonriseandset",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

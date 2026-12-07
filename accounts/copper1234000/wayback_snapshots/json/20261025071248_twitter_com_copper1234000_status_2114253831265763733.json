@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2114241052597207217",
+    "created_at": "2026-10-25T07:12:48.000Z",
+    "display_text_range": [
+      16,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:12:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114253831265763733"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1665071119920164864",
+          "start": 0,
+          "username": "DollthPrincess"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114253831265763733",
+    "in_reply_to_user_id": "1665071119920164864",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114241052597207217",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DollthPrincess 好精致好漂亮🥺和想到beauty and beast的玫瑰…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11122,
+        "height": 2560,
+        "media_key": "13_2114240955989778432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114240955989778432/img/O2COCTpFR9zpMsnG.jpg",
+        "public_metrics": {
+          "view_count": 47
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114240955989778432/vid/avc1/480x1054/XZWYK4AxGGu8KvHm.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114240955989778432/vid/avc1/1164x2560/m-krblX2hfrQ5NwK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114240955989778432/vid/avc1/720x1582/o98oJ3HoQgzK82R3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114240955989778432/pl/PPYuCJdmMZLmyjsV.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114240955989778432/vid/avc1/320x702/LdFTQxp8O1COO7TC.mp4"
+          }
+        ],
+        "width": 1164
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2114241052597207217",
+        "created_at": "2026-10-25T07:12:48.000Z",
+        "display_text_range": [
+          16,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:12:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114253831265763733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1665071119920164864",
+              "start": 0,
+              "username": "DollthPrincess"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114253831265763733",
+        "in_reply_to_user_id": "1665071119920164864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114241052597207217",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DollthPrincess 好精致好漂亮🥺和想到beauty and beast的玫瑰…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114240955989778432"
+          ]
+        },
+        "author_id": "1665071119920164864",
+        "conversation_id": "2114241052597207217",
+        "created_at": "2026-10-25T06:22:02.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T07:22:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114241052597207217"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KGPFblBFCK",
+              "end": 45,
+              "expanded_url": "https://x.com/DollthPrincess/status/2114241052597207217/video/1",
+              "media_key": "13_2114240955989778432",
+              "start": 22,
+              "url": "https://t.co/KGPFblBFCK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114241052597207217",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114240955989778432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 94,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "咦？上线就被送了玫瑰(ᐢ›⁄⁄ω⁄⁄‹ᐢ) https://t.co/KGPFblBFCK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114253831265763733",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6709,
+          "following_count": 588,
+          "like_count": 5711,
+          "listed_count": 3,
+          "media_count": 628,
+          "tweet_count": 9098
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-03T19:01:25.000Z",
+        "description": "🐇安可｜铃谙\n🐰家养银狐雾雾和雪貂斐洛\n           ・꣑୧・┈・┈・꣑୧・┈・┈・꣑୧・\n 低精力单机生活中，努力点赞૮₍ ´ ˕ ` ₎აNSFW自避",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tutooth.com/hello",
+                "end": 23,
+                "expanded_url": "https://tutooth.com/hello",
+                "start": 0,
+                "url": "https://t.co/AcjmPk32jD"
+              }
+            ]
+          }
+        },
+        "id": "1665071119920164864",
+        "is_identity_verified": false,
+        "location": "૮꒰ La-warren ꒱ა",
+        "most_recent_tweet_id": "2114253817277710712",
+        "name": "୨ৎ 𝗔𝗻𝗸𝗼 ୨ৎ",
+        "pinned_tweet_id": "2111324680196100219",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1665071119920164864/1792580596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108493480158961664/PV84odRR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 81,
+          "like_count": 8103,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 572
+        },
+        "url": "https://t.co/AcjmPk32jD",
+        "username": "DollthPrincess",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

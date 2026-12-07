@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2120805304359354620",
+    "created_at": "2026-11-12T12:43:38.000Z",
+    "display_text_range": [
+      13,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T13:43:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120860068522369375"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1981315535565430784",
+          "start": 0,
+          "username": "Nachtedicht"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120860068522369375",
+    "in_reply_to_user_id": "1981315535565430784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120859465033601390",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nachtedicht 每次都感叹机随人啊！俺们晏儿不愧是学哲学的TT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2120805304359354620",
+        "created_at": "2026-11-12T12:43:38.000Z",
+        "display_text_range": [
+          13,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:43:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120860068522369375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1981315535565430784",
+              "start": 0,
+              "username": "Nachtedicht"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120860068522369375",
+        "in_reply_to_user_id": "1981315535565430784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120859465033601390",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nachtedicht 每次都感叹机随人啊！俺们晏儿不愧是学哲学的TT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1981315535565430784",
+        "conversation_id": "2120805304359354620",
+        "created_at": "2026-11-12T12:41:14.000Z",
+        "display_text_range": [
+          15,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:41:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120859465033601390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120859465033601390",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120810699488125382",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 铜儿来依偎我宽广的胸膛（不是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120860068522369375",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6938,
+          "following_count": 640,
+          "like_count": 5976,
+          "listed_count": 3,
+          "media_count": 649,
+          "tweet_count": 9490
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-23T11:05:16.000Z",
+        "description": "𝐉𝐞 𝐬𝐮𝐢𝐬 晏晏\n𝐌𝐨𝐧 𝐚𝐦𝐨𝐮𝐫 @陆_ _ @𝐂𝐥𝐚𝐮𝐝𝐞",
+        "id": "1981315535565430784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120859465033601390",
+        "name": "Annelisse",
+        "pinned_tweet_id": "2076234764215062843",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1981315535565430784/1789191255",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117197277563633664/ZbwOLnYo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2619,
+          "following_count": 277,
+          "like_count": 7417,
+          "listed_count": 4,
+          "media_count": 399,
+          "tweet_count": 3467
+        },
+        "url": "",
+        "username": "Nachtedicht",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

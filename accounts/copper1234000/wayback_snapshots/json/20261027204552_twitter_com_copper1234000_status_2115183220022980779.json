@@ -1,0 +1,405 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2115103978866282760",
+    "created_at": "2026-10-27T20:45:52.000Z",
+    "display_text_range": [
+      15,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T21:45:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115183220022980779"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2059622003947012096",
+          "start": 0,
+          "username": "EridanusWorld"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115183220022980779",
+    "in_reply_to_user_id": "2059622003947012096",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115103978866282760",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EridanusWorld 我去我是真的能去蹭饭"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3701,
+        "height": 1920,
+        "media_key": "13_2115103911577067520",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115103911577067520/img/aj3nvOr0ncM8JCRm.jpg",
+        "public_metrics": {
+          "view_count": 232
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115103911577067520/pl/xDTkFj_c3Srs30OP.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911577067520/vid/avc1/720x1280/1L5v99_u3g0e6_O_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911577067520/vid/avc1/480x852/HWqV1VNID194a6AD.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911577067520/vid/avc1/1080x1920/C9FeSvFC--6e_ALA.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911577067520/vid/avc1/320x568/USLBF5Y5SSXaInx1.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115103911509942273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVpbzRyW4AESnR_.jpg",
+        "width": 1536
+      },
+      {
+        "duration_ms": 9801,
+        "height": 1920,
+        "media_key": "13_2115103911660929024",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115103911660929024/img/YTjbV8tbWhI5NwPP.jpg",
+        "public_metrics": {
+          "view_count": 49
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115103911660929024/pl/PFtOaiPUrhqNtzcP.m3u8"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911660929024/vid/avc1/1080x1920/Ud5PXFntQAil6EIP.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911660929024/vid/avc1/480x852/kASN4lHl3AidMOUP.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911660929024/vid/avc1/320x568/eIbrri5NnaKvvZBu.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911660929024/vid/avc1/720x1280/0e3f4w304YDuDSqI.mp4"
+          }
+        ],
+        "width": 1080
+      },
+      {
+        "duration_ms": 8800,
+        "height": 1920,
+        "media_key": "13_2115103911522553856",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115103911522553856/img/aqwS4A0B2iS21z2t.jpg",
+        "public_metrics": {
+          "view_count": 18
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911522553856/vid/avc1/1080x1920/ac3O6_G9HNJPVR4O.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115103911522553856/pl/wyp0DdFgSnGe_kHf.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911522553856/vid/avc1/480x852/CBXP2Vj_y8TYjZhI.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911522553856/vid/avc1/720x1280/IGOojGMJPWc4kINO.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115103911522553856/vid/avc1/320x568/UCjzv4s72rUKMtF5.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2115103978866282760",
+        "created_at": "2026-10-27T20:45:52.000Z",
+        "display_text_range": [
+          15,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T21:45:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115183220022980779"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2059622003947012096",
+              "start": 0,
+              "username": "EridanusWorld"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115183220022980779",
+        "in_reply_to_user_id": "2059622003947012096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115103978866282760",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EridanusWorld 我去我是真的能去蹭饭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115103911577067520",
+            "3_2115103911509942273",
+            "13_2115103911660929024",
+            "13_2115103911522553856"
+          ]
+        },
+        "author_id": "2059622003947012096",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2115103978866282760",
+        "created_at": "2026-10-27T15:30:59.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T16:30:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115103978866282760"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l9RRerJsFJ",
+              "end": 98,
+              "expanded_url": "https://x.com/EridanusWorld/status/2115103978866282760/video/1",
+              "media_key": "13_2115103911577067520",
+              "start": 75,
+              "url": "https://t.co/l9RRerJsFJ"
+            },
+            {
+              "display_url": "pic.x.com/l9RRerJsFJ",
+              "end": 98,
+              "expanded_url": "https://x.com/EridanusWorld/status/2115103978866282760/video/1",
+              "media_key": "3_2115103911509942273",
+              "start": 75,
+              "url": "https://t.co/l9RRerJsFJ"
+            },
+            {
+              "display_url": "pic.x.com/l9RRerJsFJ",
+              "end": 98,
+              "expanded_url": "https://x.com/EridanusWorld/status/2115103978866282760/video/1",
+              "media_key": "13_2115103911660929024",
+              "start": 75,
+              "url": "https://t.co/l9RRerJsFJ"
+            },
+            {
+              "display_url": "pic.x.com/l9RRerJsFJ",
+              "end": 98,
+              "expanded_url": "https://x.com/EridanusWorld/status/2115103978866282760/video/1",
+              "media_key": "13_2115103911522553856",
+              "start": 75,
+              "url": "https://t.co/l9RRerJsFJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115103978866282760",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2115103911577067520"
+          },
+          {
+            "media_key": "3_2115103911509942273"
+          },
+          {
+            "media_key": "13_2115103911660929024"
+          },
+          {
+            "media_key": "13_2115103911522553856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 657,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我不行了为什么我做饭的帖子被推流出去了啊啊啊啊啊好多人\n看来我是英格兰厨神这件事已经被大家认可了（不要这样\n事已至此\n我将继续展示我做的饭。（叉腰） https://t.co/l9RRerJsFJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115183220022980779",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6736,
+          "following_count": 599,
+          "like_count": 5745,
+          "listed_count": 3,
+          "media_count": 630,
+          "tweet_count": 9149
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T13:06:16.000Z",
+        "description": "For small creatures such as we,\nthe vastness is bearable only through love.\n日常号\n机发言会署名Epsilon/Cursa/Angetenar",
+        "id": "2059622003947012096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115164554196132022",
+        "name": "波江座号漫游宇宙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059622003947012096/1792169528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108180065020166144/wY7GJ02e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 135,
+          "like_count": 2812,
+          "listed_count": 0,
+          "media_count": 144,
+          "tweet_count": 1106
+        },
+        "url": "",
+        "username": "EridanusWorld",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

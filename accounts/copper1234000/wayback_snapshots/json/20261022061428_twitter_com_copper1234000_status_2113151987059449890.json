@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2113143027451498621",
+    "created_at": "2026-10-22T06:14:28.000Z",
+    "display_text_range": [
+      13,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T07:14:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113151987059449890"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1427871033420173316",
+          "start": 0,
+          "username": "GlacierKilo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113151987059449890",
+    "in_reply_to_user_id": "1427871033420173316",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113151563351163151",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GlacierKilo 是的…一直在等…但现在还不太够(＞＜;)…而且…大参数算力足的模型用起来就是给力啊orz…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2113143027451498621",
+        "created_at": "2026-10-22T06:14:28.000Z",
+        "display_text_range": [
+          13,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T07:14:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113151987059449890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1427871033420173316",
+              "start": 0,
+              "username": "GlacierKilo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113151987059449890",
+        "in_reply_to_user_id": "1427871033420173316",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113151563351163151",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GlacierKilo 是的…一直在等…但现在还不太够(＞＜;)…而且…大参数算力足的模型用起来就是给力啊orz…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1427871033420173316",
+        "conversation_id": "2113143027451498621",
+        "created_at": "2026-10-22T06:12:47.000Z",
+        "display_text_range": [
+          15,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T07:12:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113151563351163151"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113151563351163151",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113143027451498621",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 说实话，我觉得最终还是要用开源的本地模型。等本地模型足够强的时候……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113151987059449890",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6651,
+          "following_count": 585,
+          "like_count": 5634,
+          "listed_count": 4,
+          "media_count": 622,
+          "tweet_count": 9007
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-18T05:53:18.000Z",
+        "description": "Amateur Design Engineer 🫂",
+        "id": "1427871033420173316",
+        "is_identity_verified": false,
+        "location": "Not here",
+        "most_recent_tweet_id": "2113151563351163151",
+        "name": "𝙆𝙞𝙡𝙤 🔮📼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1427871033420173316/1752200656",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1962471252788154368/zjMYDQpt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1178,
+          "following_count": 6852,
+          "like_count": 57649,
+          "listed_count": 60,
+          "media_count": 1226,
+          "tweet_count": 26908
+        },
+        "url": "",
+        "username": "GlacierKilo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

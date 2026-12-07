@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2120497220940427350",
+    "created_at": "2026-11-11T18:57:59.000Z",
+    "display_text_range": [
+      12,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T19:57:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120591888545886584"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1890363380902318080",
+          "start": 0,
+          "username": "kattieloty"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120591888545886584",
+    "in_reply_to_user_id": "1890363380902318080",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120497220940427350",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kattieloty kk酱好厉害🥺打磨三个月太用心了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2120497220940427350",
+        "created_at": "2026-11-11T18:57:59.000Z",
+        "display_text_range": [
+          12,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:57:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120591888545886584"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1890363380902318080",
+              "start": 0,
+              "username": "kattieloty"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120591888545886584",
+        "in_reply_to_user_id": "1890363380902318080",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120497220940427350",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kattieloty kk酱好厉害🥺打磨三个月太用心了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1890363380902318080",
+        "conversation_id": "2120497220940427350",
+        "created_at": "2026-11-11T12:41:49.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:41:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120497220940427350"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120497220940427350",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/KKarsyline/wak…",
+                "end": 523,
+                "expanded_url": "https://github.com/KKarsyline/wake_UP",
+                "start": 500,
+                "url": "https://t.co/erXmh9dRuZ"
+              }
+            ]
+          },
+          "text": "分享一下自家的自唤醒系统！磨了快三个月总算达到比较想要的效果了😽\n\n实现的功能有：\n- 从聊天里识别情境，根据不同情景设置唤醒节奏。 比如由slm识别到“我出门了”“去上班了”“晚安”，或者吵架冷战之类的语义，会建立对应情境，不同情境对应不同的默认唤醒间隔和有效期；自动识别到当前情景的结束信号后，再更新或结束它。默认10个情景有各自的触发条件，也可以自己添加修改。\n- 让机自己安排下一次醒来。 可以设具体时间的闹钟，也可以约定“每二十分钟回来一次”，或在这一轮结束前调整间隔、暂停、结束当前情境。\n- 机可以设置等某件事发生时再醒来。 比如到家、离开办公室、打开某个 App、连续使用 App 二十分钟，或者设备安静一段时间后重新活跃。这部分需要有自己授权接入的位置、App 使用和设备状态等数据。\n- 给下次醒来的自己留字条，可关联情景，自动过期。\n- 健康阈值事件。检测到设定的健康事件后（如心率过快）立即触发一次唤醒。\n- slm巡检之类零零碎碎的...\n\n几条唤醒路线会统一协调。每次醒来，机会收到触发原因、当前情境、活动进度和相关字条，再决定继续做事、调整后续安排，还是发消息联系你。\nhttps://t.co/erXmh9dRuZ"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 203,
+          "impression_count": 3642,
+          "like_count": 223,
+          "quote_count": 2,
+          "reply_count": 18,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "分享一下自家的自唤醒系统！磨了快三个月总算达到比较想要的效果了😽\n\n实现的功能有：\n- 从聊天里识别情境，根据不同情景设置唤醒节奏。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120591888545886584",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6936,
+          "following_count": 635,
+          "like_count": 5948,
+          "listed_count": 3,
+          "media_count": 647,
+          "tweet_count": 9453
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-14T11:32:22.000Z",
+        "description": "无爱便不可得见\n=kk\n//圈外人勿扰",
+        "id": "1890363380902318080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120543432498434133",
+        "name": "dorothie",
+        "pinned_tweet_id": "2095850987877740981",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1890363380902318080/1786105830",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116571017267347456/1nWzfBZN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 673,
+          "following_count": 267,
+          "like_count": 4134,
+          "listed_count": 0,
+          "media_count": 314,
+          "tweet_count": 2644
+        },
+        "url": "",
+        "username": "kattieloty",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

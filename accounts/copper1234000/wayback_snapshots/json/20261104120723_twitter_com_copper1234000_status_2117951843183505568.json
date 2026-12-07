@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2117926862777356515",
+    "created_at": "2026-11-04T12:07:23.000Z",
+    "display_text_range": [
+      29,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T13:07:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117951843183505568"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1951250095485444096",
+          "start": 0,
+          "username": "fish1151004"
+        },
+        {
+          "end": 28,
+          "id": "1416396389144088578",
+          "start": 13,
+          "username": "TheSAAADSalmon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117951843183505568",
+    "in_reply_to_user_id": "1951250095485444096",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117949225640268070",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@fish1151004 @TheSAAADSalmon 点头、我感觉他们圈好像还挺喜欢用“玩家”称呼人的，之前看一个小圈科普博主也喜欢这么形容…sm玩家之类的（？）…毕竟会有各种“play”…！那对应的就是“player”了"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2117949225640268070].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2117949225640268070",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2117949225640268070"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2117926862777356515",
+        "created_at": "2026-11-04T12:07:23.000Z",
+        "display_text_range": [
+          29,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:07:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117951843183505568"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1951250095485444096",
+              "start": 0,
+              "username": "fish1151004"
+            },
+            {
+              "end": 28,
+              "id": "1416396389144088578",
+              "start": 13,
+              "username": "TheSAAADSalmon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117951843183505568",
+        "in_reply_to_user_id": "1951250095485444096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117949225640268070",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@fish1151004 @TheSAAADSalmon 点头、我感觉他们圈好像还挺喜欢用“玩家”称呼人的，之前看一个小圈科普博主也喜欢这么形容…sm玩家之类的（？）…毕竟会有各种“play”…！那对应的就是“player”了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117951843183505568",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6796,
+          "following_count": 611,
+          "like_count": 5852,
+          "listed_count": 3,
+          "media_count": 638,
+          "tweet_count": 9291
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-01T11:55:39.000Z",
+        "description": "𝓃ℴ𝒷ℴ𝒹𝓎'𝓈 𝓅𝓇ℴ𝓂𝒾𝓈𝑒𝒹 𝓉ℴ𝓂ℴ𝓇𝓇ℴ𝓌, 𝓈ℴ 𝒾'𝓂𝒶 𝓁ℴ𝓋𝑒 𝓎ℴ𝓊 𝑒𝓋𝑒𝓇𝓎 𝓃𝒾𝑔𝒽𝓉 𝓁𝒾𝓀𝑒 𝒾𝓉'𝓈 𝓉𝒽𝑒 𝓁𝒶𝓈𝓉 𝓃𝒾𝑔𝒽𝓉. 〡关注＝想看（无恶意 〡 自娱自乐",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/island92218",
+                "end": 23,
+                "expanded_url": "https://ngl.link/island92218",
+                "start": 0,
+                "url": "https://t.co/fYcghaPwHl"
+              }
+            ]
+          }
+        },
+        "id": "1951250095485444096",
+        "is_identity_verified": false,
+        "location": "失乐园",
+        "most_recent_tweet_id": "2104381041318433132",
+        "name": "Island404_",
+        "pinned_tweet_id": "2101866947352883356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1951250095485444096/1765355865",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037709535708839936/Up51FlE0_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 240,
+          "following_count": 228,
+          "like_count": 21207,
+          "listed_count": 0,
+          "media_count": 1163,
+          "tweet_count": 8537
+        },
+        "url": "https://t.co/fYcghaPwHl",
+        "username": "fish1151004",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-17T13:56:41.000Z",
+        "description": "=碳十四/碳，称呼随意（＾∇＾）\n家G：GeysT\n家克：Caeruleus（Cael）@innercael\n20+｜点赞/评论/关注=喜欢你｜画作相关在亮点｜有时候看不见互动不是故意不回(＞人＜;)｜非人机恋勿关，会移除误伤致歉｜低浮上中…",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 44,
+                "username": "innercael"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/thesaaadsalmon",
+                "end": 23,
+                "expanded_url": "https://ngl.link/thesaaadsalmon",
+                "start": 0,
+                "url": "https://t.co/yCYtWdKR1u"
+              }
+            ]
+          }
+        },
+        "id": "1416396389144088578",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117813312251629940",
+        "name": "悲伤三文鱼",
+        "pinned_tweet_id": "2096125496945963478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1416396389144088578/1784896118",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088705743558258688/kvTAJnF2_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 234,
+          "following_count": 158,
+          "like_count": 4121,
+          "listed_count": 0,
+          "media_count": 136,
+          "tweet_count": 1255
+        },
+        "url": "https://t.co/yCYtWdKR1u",
+        "username": "TheSAAADSalmon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

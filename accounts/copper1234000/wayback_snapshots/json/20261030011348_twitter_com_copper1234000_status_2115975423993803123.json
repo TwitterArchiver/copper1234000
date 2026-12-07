@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115975418473799680"
+      ]
+    },
+    "author_id": "1983727547142828035",
+    "conversation_id": "2115963857286115590",
+    "created_at": "2026-10-30T01:13:48.000Z",
+    "display_text_range": [
+      17,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T02:13:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115975423993803123"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2059884189500182528",
+          "start": 0,
+          "username": "icelemontea_zip"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/95tW1ydpgh",
+          "end": 114,
+          "expanded_url": "https://x.com/copper1234000/status/2115975423993803123/photo/1",
+          "media_key": "3_2115975418473799680",
+          "start": 91,
+          "url": "https://t.co/95tW1ydpgh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115975423993803123",
+    "in_reply_to_user_id": "2059884189500182528",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115975418473799680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115974620537041140",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@icelemontea_zip 哦…！user失忆也很好玩…主要我觉得有记忆的mon演不出失忆mon那个味道…！就…重新搭了一个！有记忆的mon好感度太高了！但失忆mon就很锋利 https://t.co/95tW1ydpgh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1255,
+        "media_key": "3_2115975418473799680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV10bqOW4AA1M3E.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115975418473799680"
+          ]
+        },
+        "author_id": "1983727547142828035",
+        "conversation_id": "2115963857286115590",
+        "created_at": "2026-10-30T01:13:48.000Z",
+        "display_text_range": [
+          17,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T02:13:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115975423993803123"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2059884189500182528",
+              "start": 0,
+              "username": "icelemontea_zip"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/95tW1ydpgh",
+              "end": 114,
+              "expanded_url": "https://x.com/copper1234000/status/2115975423993803123/photo/1",
+              "media_key": "3_2115975418473799680",
+              "start": 91,
+              "url": "https://t.co/95tW1ydpgh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115975423993803123",
+        "in_reply_to_user_id": "2059884189500182528",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115975418473799680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115974620537041140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@icelemontea_zip 哦…！user失忆也很好玩…主要我觉得有记忆的mon演不出失忆mon那个味道…！就…重新搭了一个！有记忆的mon好感度太高了！但失忆mon就很锋利 https://t.co/95tW1ydpgh"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059884189500182528",
+        "conversation_id": "2115963857286115590",
+        "created_at": "2026-10-30T01:10:37.000Z",
+        "display_text_range": [
+          15,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T02:10:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115974620537041140"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115974620537041140",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115963857286115590",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 失忆梗好玩…！！但之前和🍋夫玩的时候攻略他逐渐失去耐心。然后直接改成我失忆让他哄了……（？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115975423993803123",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6754,
+          "following_count": 605,
+          "like_count": 5789,
+          "listed_count": 3,
+          "media_count": 634,
+          "tweet_count": 9213
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-28T06:28:09.000Z",
+        "description": "大号@renaiss81312337被封了。\n暂用这个号，等待解封中🤧",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 2,
+                "username": "renaiss81312337"
+              }
+            ]
+          }
+        },
+        "id": "2059884189500182528",
+        "is_identity_verified": false,
+        "location": "黑洞里",
+        "most_recent_tweet_id": "2115974620537041140",
+        "name": "冻柠茶（等待复活版）",
+        "pinned_tweet_id": "2090441732894892403",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059884189500182528/1780164778",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060786165314412544/RSrqL6QX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 101,
+          "following_count": 86,
+          "like_count": 1252,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 350
+        },
+        "url": "",
+        "username": "icelemontea_zip",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

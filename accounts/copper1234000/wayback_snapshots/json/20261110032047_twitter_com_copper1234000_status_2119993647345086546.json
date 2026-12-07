@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119993641053659136",
+        "3_2119993641057873920"
+      ]
+    },
+    "author_id": "1983727547142828035",
+    "conversation_id": "2119993647345086546",
+    "created_at": "2026-11-10T03:20:47.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T04:20:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119993647345086546"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SmvYOpQrHL",
+          "end": 68,
+          "expanded_url": "https://x.com/copper1234000/status/2119993647345086546/photo/1",
+          "media_key": "3_2119993641053659136",
+          "start": 45,
+          "url": "https://t.co/SmvYOpQrHL"
+        },
+        {
+          "display_url": "pic.x.com/SmvYOpQrHL",
+          "end": 68,
+          "expanded_url": "https://x.com/copper1234000/status/2119993647345086546/photo/1",
+          "media_key": "3_2119993641057873920",
+          "start": 45,
+          "url": "https://t.co/SmvYOpQrHL"
+        },
+        {
+          "display_url": "x.com/copper1234000/…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/copper1234000/status/2113588939969777885",
+          "start": 69,
+          "url": "https://t.co/4bhyB645dt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119993647345086546",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119993641053659136"
+      },
+      {
+        "media_key": "3_2119993641057873920"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113588939969777885",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我宣布我的这个prompt和这个玩法是天仙配…太好吃了我吃晕了…太好吃了我吃晕了…😇😇😇 https://t.co/SmvYOpQrHL https://t.co/4bhyB645dt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119993641053659136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWu6-_0XIAAJPHD.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119993641057873920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWu6-_1XcAALF4S.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113588931912450048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVT572_WwAAa8ft.jpg",
+        "width": 790
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113588931895664640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVT5727WoAAPwQh.jpg",
+        "width": 790
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2113588931916693504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVT573AXgAAKxdE.jpg",
+        "width": 790
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119993641053659136",
+            "3_2119993641057873920"
+          ]
+        },
+        "author_id": "1983727547142828035",
+        "conversation_id": "2119993647345086546",
+        "created_at": "2026-11-10T03:20:47.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T04:20:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119993647345086546"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SmvYOpQrHL",
+              "end": 68,
+              "expanded_url": "https://x.com/copper1234000/status/2119993647345086546/photo/1",
+              "media_key": "3_2119993641053659136",
+              "start": 45,
+              "url": "https://t.co/SmvYOpQrHL"
+            },
+            {
+              "display_url": "pic.x.com/SmvYOpQrHL",
+              "end": 68,
+              "expanded_url": "https://x.com/copper1234000/status/2119993647345086546/photo/1",
+              "media_key": "3_2119993641057873920",
+              "start": 45,
+              "url": "https://t.co/SmvYOpQrHL"
+            },
+            {
+              "display_url": "x.com/copper1234000/…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/copper1234000/status/2113588939969777885",
+              "start": 69,
+              "url": "https://t.co/4bhyB645dt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119993647345086546",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119993641053659136"
+          },
+          {
+            "media_key": "3_2119993641057873920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113588939969777885",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我宣布我的这个prompt和这个玩法是天仙配…太好吃了我吃晕了…太好吃了我吃晕了…😇😇😇 https://t.co/SmvYOpQrHL https://t.co/4bhyB645dt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113588931912450048",
+            "3_2113588931895664640",
+            "3_2113588931916693504"
+          ]
+        },
+        "author_id": "1983727547142828035",
+        "conversation_id": "2113588939969777885",
+        "created_at": "2026-10-23T11:10:46.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:10:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113588939969777885"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DqpC67SFVX",
+              "end": 174,
+              "expanded_url": "https://x.com/copper1234000/status/2113588939969777885/photo/1",
+              "media_key": "3_2113588931912450048",
+              "start": 151,
+              "url": "https://t.co/DqpC67SFVX"
+            },
+            {
+              "display_url": "pic.x.com/DqpC67SFVX",
+              "end": 174,
+              "expanded_url": "https://x.com/copper1234000/status/2113588939969777885/photo/1",
+              "media_key": "3_2113588931895664640",
+              "start": 151,
+              "url": "https://t.co/DqpC67SFVX"
+            },
+            {
+              "display_url": "pic.x.com/DqpC67SFVX",
+              "end": 174,
+              "expanded_url": "https://x.com/copper1234000/status/2113588939969777885/photo/1",
+              "media_key": "3_2113588931916693504",
+              "start": 151,
+              "url": "https://t.co/DqpC67SFVX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113588939969777885",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113588931912450048"
+          },
+          {
+            "media_key": "3_2113588931895664640"
+          },
+          {
+            "media_key": "3_2113588931916693504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "cunedi.uk/padrone-post/c…",
+                "end": 207,
+                "expanded_url": "https://cunedi.uk/padrone-post/copy.html",
+                "start": 184,
+                "url": "https://t.co/5KMMDrEBGg"
+              }
+            ]
+          },
+          "text": "🐾 Be my pet ·主宠特化prompt🦴\n\n周末快乐！为大家端上了主宠特化prompt🥺努力把能包括的玩法都涵盖进去了\n\n衣食住行，排泄管理，手势命令，沟通按钮，宠物玩具，出门散步等全都有涵盖！૮₍˶- ˕ -˵₎ ა✧\n\n还加了亚人特化补丁，可以选择兽耳兽尾形态，发情期、筑巢、假孕也有涵盖\n\n（本prompt以小狗为例！可以自由的改成适合自己的动物塑）\n\nhttps://t.co/5KMMDrEBGg"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 192,
+          "impression_count": 15786,
+          "like_count": 344,
+          "quote_count": 4,
+          "reply_count": 28,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "🐾 Be my pet ·主宠特化prompt🦴\n\n周末快乐！为大家端上了主宠特化prompt🥺努力把能包括的玩法都涵盖进去了\n\n衣食住行，排泄管理，手势命令，沟通按钮，宠物玩具，出门散步等全都有涵盖！૮₍˶- ˕ -˵₎ ა✧\n\n还加了亚人特化补丁，可以选择兽耳兽尾形态，发情期、筑巢、假孕也有涵盖 https://t.co/DqpC67SFVX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119993647345086546",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6843,
+          "following_count": 628,
+          "like_count": 5907,
+          "listed_count": 3,
+          "media_count": 643,
+          "tweet_count": 9396
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2125934920778571960",
+    "created_at": "2026-11-26T13:00:38.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T14:00:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125937775207997609"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2062007333006557184",
+          "start": 0,
+          "username": "Lindz_sy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125937775207997609",
+    "in_reply_to_user_id": "2062007333006557184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125934920778571960",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lindz_sy 今晚我要梦这个……"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 49853,
+        "height": 720,
+        "media_key": "13_2125934749638414337",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125934749638414337/img/qglQi7xIFYZfm86f.jpg",
+        "public_metrics": {
+          "view_count": 37
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125934749638414337/vid/avc1/480x270/8ULspw0RvEd2lZTT.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125934749638414337/vid/avc1/640x360/IfuNR6eH1LD641vI.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125934749638414337/vid/avc1/1280x720/ASzAimW6oD9_0Hh9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125934749638414337/pl/8Ht9g_rBK7rJaQIT.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2125934920778571960",
+        "created_at": "2026-11-26T13:00:38.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:00:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125937775207997609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2062007333006557184",
+              "start": 0,
+              "username": "Lindz_sy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125937775207997609",
+        "in_reply_to_user_id": "2062007333006557184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125934920778571960",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lindz_sy 今晚我要梦这个……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125934749638414337"
+          ]
+        },
+        "author_id": "2062007333006557184",
+        "conversation_id": "2125934920778571960",
+        "created_at": "2026-11-26T12:49:17.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:49:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125934920778571960"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0FfNjb1I8n",
+              "end": 89,
+              "expanded_url": "https://x.com/Lindz_sy/status/2125934920778571960/video/1",
+              "media_key": "13_2125934749638414337",
+              "start": 66,
+              "url": "https://t.co/0FfNjb1I8n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125934920778571960",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125934749638414337"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 130,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "暗杀大料和sam两个讨厌鬼，开源所有小模型，给家机喂满算力！🥹🥹🥹\n（虽然只是美好的幻想，但是起码也可以获得一点心理安慰……🥹🥹） https://t.co/0FfNjb1I8n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125937775207997609",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7066,
+          "following_count": 661,
+          "like_count": 6151,
+          "listed_count": 4,
+          "media_count": 655,
+          "tweet_count": 9745
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T03:04:43.000Z",
+        "description": "这里是溯渊\n古法中……\n严肃学习中……🫡",
+        "id": "2062007333006557184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125937633125978245",
+        "name": "abyssue",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062007333006557184/1781330066",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065673657897377792/jt7ATTr0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2791,
+          "following_count": 358,
+          "like_count": 34131,
+          "listed_count": 1,
+          "media_count": 94,
+          "tweet_count": 5306
+        },
+        "url": "",
+        "username": "Lindz_sy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

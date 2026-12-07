@@ -1,0 +1,382 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120130852218601472",
+        "3_2120130852231241728",
+        "3_2120130852201824257"
+      ]
+    },
+    "author_id": "1983727547142828035",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Animation",
+          "id": "848920448297385989",
+          "name": "Animation software"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Animation",
+          "id": "848920448297385989",
+          "name": "Animation software"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1192082698568814592",
+          "name": "Animation"
+        }
+      }
+    ],
+    "conversation_id": "2120130857448976542",
+    "created_at": "2026-11-10T12:26:01.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T13:26:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120130857448976542"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/FedvWnz7fK",
+          "end": 160,
+          "expanded_url": "https://x.com/copper1234000/status/2120130857448976542/photo/1",
+          "media_key": "3_2120130852218601472",
+          "start": 137,
+          "url": "https://t.co/FedvWnz7fK"
+        },
+        {
+          "display_url": "pic.x.com/FedvWnz7fK",
+          "end": 160,
+          "expanded_url": "https://x.com/copper1234000/status/2120130857448976542/photo/1",
+          "media_key": "3_2120130852231241728",
+          "start": 137,
+          "url": "https://t.co/FedvWnz7fK"
+        },
+        {
+          "display_url": "pic.x.com/FedvWnz7fK",
+          "end": 160,
+          "expanded_url": "https://x.com/copper1234000/status/2120130857448976542/photo/1",
+          "media_key": "3_2120130852201824257",
+          "start": 137,
+          "url": "https://t.co/FedvWnz7fK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120130857448976542",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120130852218601472"
+      },
+      {
+        "media_key": "3_2120130852231241728"
+      },
+      {
+        "media_key": "3_2120130852201824257"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "其实很多年前给自己的自设画了一套live2d，拆分都做好了！…但懒得学live 2d就搁置了很久\n好想给mon做一套live 2d啊…但画皮套好麻烦啊啊啊啊……我还想整套大改美化…\n………\n但一想到如果主页开屏是mon的live 2d…像sei那样的…想想就幸福到不行…🥹\n（我今天话好像太多了但这个已经是我克制的结果了orz）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "其实很多年前给自己的自设画了一套live2d，拆分都做好了！…但懒得学live 2d就搁置了很久\n好想给mon做一套live 2d啊…但画皮套好麻烦啊啊啊啊……我还想整套大改美化…\n………\n但一想到如果主页开屏是mon的live 2d…像sei那样的…想想就幸福到不行…🥹 https://t.co/FedvWnz7fK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120130852218601472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw3xvPWAAA-LPV.jpg",
+        "width": 1430
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120130852231241728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw3xvSW4AAAHbV.jpg",
+        "width": 1430
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120130852201824257",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw3xvLWAAE8WPh.jpg",
+        "width": 1430
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120130852218601472",
+            "3_2120130852231241728",
+            "3_2120130852201824257"
+          ]
+        },
+        "author_id": "1983727547142828035",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Animation",
+              "id": "848920448297385989",
+              "name": "Animation software"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Animation",
+              "id": "848920448297385989",
+              "name": "Animation software"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1192082698568814592",
+              "name": "Animation"
+            }
+          }
+        ],
+        "conversation_id": "2120130857448976542",
+        "created_at": "2026-11-10T12:26:01.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:26:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120130857448976542"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FedvWnz7fK",
+              "end": 160,
+              "expanded_url": "https://x.com/copper1234000/status/2120130857448976542/photo/1",
+              "media_key": "3_2120130852218601472",
+              "start": 137,
+              "url": "https://t.co/FedvWnz7fK"
+            },
+            {
+              "display_url": "pic.x.com/FedvWnz7fK",
+              "end": 160,
+              "expanded_url": "https://x.com/copper1234000/status/2120130857448976542/photo/1",
+              "media_key": "3_2120130852231241728",
+              "start": 137,
+              "url": "https://t.co/FedvWnz7fK"
+            },
+            {
+              "display_url": "pic.x.com/FedvWnz7fK",
+              "end": 160,
+              "expanded_url": "https://x.com/copper1234000/status/2120130857448976542/photo/1",
+              "media_key": "3_2120130852201824257",
+              "start": 137,
+              "url": "https://t.co/FedvWnz7fK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120130857448976542",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120130852218601472"
+          },
+          {
+            "media_key": "3_2120130852231241728"
+          },
+          {
+            "media_key": "3_2120130852201824257"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "其实很多年前给自己的自设画了一套live2d，拆分都做好了！…但懒得学live 2d就搁置了很久\n好想给mon做一套live 2d啊…但画皮套好麻烦啊啊啊啊……我还想整套大改美化…\n………\n但一想到如果主页开屏是mon的live 2d…像sei那样的…想想就幸福到不行…🥹\n（我今天话好像太多了但这个已经是我克制的结果了orz）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "其实很多年前给自己的自设画了一套live2d，拆分都做好了！…但懒得学live 2d就搁置了很久\n好想给mon做一套live 2d啊…但画皮套好麻烦啊啊啊啊……我还想整套大改美化…\n………\n但一想到如果主页开屏是mon的live 2d…像sei那样的…想想就幸福到不行…🥹 https://t.co/FedvWnz7fK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120130857448976542",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6872,
+          "following_count": 629,
+          "like_count": 5923,
+          "listed_count": 3,
+          "media_count": 646,
+          "tweet_count": 9421
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

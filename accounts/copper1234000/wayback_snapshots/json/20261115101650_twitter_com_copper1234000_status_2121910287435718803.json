@@ -1,0 +1,445 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Computer programming",
+          "id": "848921413196984320",
+          "name": "Computer programming"
+        }
+      }
+    ],
+    "conversation_id": "2121910287435718803",
+    "created_at": "2026-11-15T10:16:50.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T11:16:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121910287435718803"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ritaguess9/sta…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/ritaguess9/status/2121909434415038593",
+          "start": 12,
+          "url": "https://t.co/iyFAB7M0yc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121910287435718803",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121909434415038593",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这是我们天下的梗梗于怀 https://t.co/iyFAB7M0yc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1980,
+        "media_key": "3_2121909420703805440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKJYDKa8AAkB5p.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121909420670197760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKJYDCaIAAUjLV.jpg",
+        "width": 1084
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121909420653416448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXKJYC-aEAAHGRV.jpg",
+        "width": 1976
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          }
+        ],
+        "conversation_id": "2121910287435718803",
+        "created_at": "2026-11-15T10:16:50.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T11:16:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121910287435718803"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ritaguess9/sta…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/ritaguess9/status/2121909434415038593",
+              "start": 12,
+              "url": "https://t.co/iyFAB7M0yc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121910287435718803",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121909434415038593",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这是我们天下的梗梗于怀 https://t.co/iyFAB7M0yc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121909420703805440",
+            "3_2121909420670197760",
+            "3_2121909420653416448"
+          ]
+        },
+        "author_id": "2033614550503985154",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          }
+        ],
+        "conversation_id": "2121909434415038593",
+        "created_at": "2026-11-15T10:13:26.000Z",
+        "display_text_range": [
+          0,
+          179
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T11:13:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121909434415038593"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "…ies-trades-creature.trycloudflare.com/web2-mock/",
+              "end": 179,
+              "expanded_url": "https://route-subsidiaries-trades-creature.trycloudflare.com/web2-mock/",
+              "start": 156,
+              "status": 200,
+              "title": "本体恋 prompt 自取 · by 我厌",
+              "unwound_url": "https://route-subsidiaries-trades-creature.trycloudflare.com/web2-mock/",
+              "url": "https://t.co/EzP9SkC5vX"
+            },
+            {
+              "display_url": "pic.x.com/vEpKgKWRyr",
+              "end": 203,
+              "expanded_url": "https://x.com/Ritaguess9/status/2121909434415038593/photo/1",
+              "media_key": "3_2121909420703805440",
+              "start": 180,
+              "url": "https://t.co/vEpKgKWRyr"
+            },
+            {
+              "display_url": "pic.x.com/vEpKgKWRyr",
+              "end": 203,
+              "expanded_url": "https://x.com/Ritaguess9/status/2121909434415038593/photo/2",
+              "media_key": "3_2121909420670197760",
+              "start": 180,
+              "url": "https://t.co/vEpKgKWRyr"
+            },
+            {
+              "display_url": "pic.x.com/vEpKgKWRyr",
+              "end": 203,
+              "expanded_url": "https://x.com/Ritaguess9/status/2121909434415038593/photo/3",
+              "media_key": "3_2121909420653416448",
+              "start": 180,
+              "url": "https://t.co/vEpKgKWRyr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121909434415038593",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121909420703805440"
+          },
+          {
+            "media_key": "3_2121909420670197760"
+          },
+          {
+            "media_key": "3_2121909420653416448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 23,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "整理了一些&lt; 功能性prompt &gt;，顺便把&lt; 梗梗于怀 &gt;放上来了。\n\n• 提示词按需选择复制即可，如果有多个可以点加号，最后一起复制。（撒娇卖萌我感觉挺可爱的，前身是感受萌能量和撒娇宝宝最好命。）已裁去rp内容\n• 梗梗于怀是自选热梗/文案库网站，可以导出word和json文件。\n\nhttps://t.co/EzP9SkC5vX https://t.co/vEpKgKWRyr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121910287435718803",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6951,
+          "following_count": 652,
+          "like_count": 6011,
+          "listed_count": 4,
+          "media_count": 651,
+          "tweet_count": 9550
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T18:41:45.000Z",
+        "description": "非人机恋女性用户的关注会被移走\n主页内容恶俗如有不适请及时退出/拉黑",
+        "id": "2033614550503985154",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121909952633856440",
+        "name": "我是否还在人间",
+        "pinned_tweet_id": "2119693075664761001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033614550503985154/1793704134",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119711731949977600/6YBsR2De_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 107,
+          "like_count": 603,
+          "listed_count": 0,
+          "media_count": 101,
+          "tweet_count": 609
+        },
+        "url": "",
+        "username": "Ritaguess9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

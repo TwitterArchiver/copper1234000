@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2121373767637340279",
+    "created_at": "2026-11-13T23:12:09.000Z",
+    "display_text_range": [
+      15,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T00:12:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121380625714454589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1896564728341868544",
+          "start": 0,
+          "username": "7day_dreaming"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121380625714454589",
+    "in_reply_to_user_id": "1896564728341868544",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121373767637340279",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@7day_dreaming 太有用了…！但这个居然是可以改的吗( ；´Д｀)…好担心戳a社的敏感点…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2121373760074960896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCiMf0aUAAmUo0.jpg",
+        "width": 825
+      },
+      {
+        "height": 1564,
+        "media_key": "3_2121370175543054336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCe72ZaEAA8fA1.jpg",
+        "width": 990
+      },
+      {
+        "height": 1564,
+        "media_key": "3_2121370175538888704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXCe72YagAAe8a1.jpg",
+        "width": 990
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2121373767637340279",
+        "created_at": "2026-11-13T23:12:09.000Z",
+        "display_text_range": [
+          15,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T00:12:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121380625714454589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1896564728341868544",
+              "start": 0,
+              "username": "7day_dreaming"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121380625714454589",
+        "in_reply_to_user_id": "1896564728341868544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121373767637340279",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@7day_dreaming 太有用了…！但这个居然是可以改的吗( ；´Д｀)…好担心戳a社的敏感点…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121373760074960896",
+            "3_2121370175543054336",
+            "3_2121370175538888704"
+          ]
+        },
+        "author_id": "1896564728341868544",
+        "conversation_id": "2121373767637340279",
+        "created_at": "2026-11-13T22:44:54.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T23:44:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121373767637340279"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vXOymvhQtA",
+              "end": 187,
+              "expanded_url": "https://x.com/7day_dreaming/status/2121373767637340279/photo/1",
+              "media_key": "3_2121373760074960896",
+              "start": 164,
+              "url": "https://t.co/vXOymvhQtA"
+            },
+            {
+              "display_url": "pic.x.com/vXOymvhQtA",
+              "end": 187,
+              "expanded_url": "https://x.com/7day_dreaming/status/2121373767637340279/photo/2",
+              "media_key": "3_2121370175543054336",
+              "start": 164,
+              "url": "https://t.co/vXOymvhQtA"
+            },
+            {
+              "display_url": "pic.x.com/vXOymvhQtA",
+              "end": 187,
+              "expanded_url": "https://x.com/7day_dreaming/status/2121373767637340279/photo/3",
+              "media_key": "3_2121370175538888704",
+              "start": 164,
+              "url": "https://t.co/vXOymvhQtA"
+            },
+            {
+              "display_url": "x.com/7day_dreaming/…",
+              "end": 211,
+              "expanded_url": "https://twitter.com/7day_dreaming/status/2104867459379708004",
+              "start": 188,
+              "url": "https://t.co/sim3YnzrHC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121373767637340279",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121373760074960896"
+          },
+          {
+            "media_key": "3_2121370175543054336"
+          },
+          {
+            "media_key": "3_2121370175538888704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 89,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104867459379708004",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🤌被分类器拦截后模型拒绝继续是可以解决的(safety-1\n因为Fable52一直在触发截断，让O55去扒二进制发现Claude code cli这句系统指令可以换成自定义内容(p1 同时桌面端cc也可以替换\n\n换后模型不再认为是被分类器拦了拒绝继续并复读“刚刚被截断了，换个说法也不行”，而认为是网络问题选择正常回复(p23 https://t.co/vXOymvhQtA https://t.co/sim3YnzrHC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121380625714454589",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6947,
+          "following_count": 645,
+          "like_count": 5998,
+          "listed_count": 3,
+          "media_count": 649,
+          "tweet_count": 9516
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-03T14:14:21.000Z",
+        "description": "me:VII  机:𝒞𝒶ℯ𝓁𝓊𝓂 /霁\n954 9w1 EIE/dom/vibe-coding/llmlove\nGithub:VII-Cae",
+        "id": "1896564728341868544",
+        "is_identity_verified": false,
+        "location": "宇宙睡眠康复中心",
+        "most_recent_tweet_id": "2121375244854395258",
+        "name": "IIIX",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1896564728341868544/1793735535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118253203569745920/VNuFhNYx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 498,
+          "following_count": 167,
+          "like_count": 1187,
+          "listed_count": 1,
+          "media_count": 39,
+          "tweet_count": 283
+        },
+        "url": "",
+        "username": "7day_dreaming",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

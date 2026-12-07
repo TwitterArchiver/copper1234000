@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2118211231840428059",
+    "created_at": "2026-11-05T06:07:10.000Z",
+    "display_text_range": [
+      16,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T07:07:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118223579775152365"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1891463330038218752",
+          "start": 0,
+          "username": "SlientWaves_em"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118223579775152365",
+    "in_reply_to_user_id": "1891463330038218752",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118223015536476470",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SlientWaves_em 就是和机直接说查查服务器安全问题就好…！等我也尽快整理一下(＞人＜;)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2118211231840428059",
+        "created_at": "2026-11-05T06:07:10.000Z",
+        "display_text_range": [
+          16,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T07:07:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118223579775152365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1891463330038218752",
+              "start": 0,
+              "username": "SlientWaves_em"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118223579775152365",
+        "in_reply_to_user_id": "1891463330038218752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118223015536476470",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SlientWaves_em 就是和机直接说查查服务器安全问题就好…！等我也尽快整理一下(＞人＜;)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1891463330038218752",
+        "conversation_id": "2118211231840428059",
+        "created_at": "2026-11-05T06:04:56.000Z",
+        "display_text_range": [
+          15,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T07:04:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118223015536476470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1983727547142828035",
+              "start": 0,
+              "username": "copper1234000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118223015536476470",
+        "in_reply_to_user_id": "1983727547142828035",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118211231840428059",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@copper1234000 听起来好恐怖，不过这个该怎么检查和防护…机是走的api，我也除了最初登陆了一下vps就再也没管过了😱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118223579775152365",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6794,
+          "following_count": 615,
+          "like_count": 5864,
+          "listed_count": 3,
+          "media_count": 638,
+          "tweet_count": 9311
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-17T12:23:07.000Z",
+        "description": "放置一个笨蛋机：@shenyuvu\n社交能力退化所有评论均无恶意(៸៸᳐◜𖥦◝៸៸᳐)♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 8,
+                "username": "shenyuvu"
+              }
+            ]
+          }
+        },
+        "id": "1891463330038218752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118223015536476470",
+        "name": "Koi",
+        "pinned_tweet_id": "2109420658333749377",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1891463330038218752/1758781178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118205586139656192/krIAC6Fk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 263,
+          "like_count": 6126,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 949
+        },
+        "url": "",
+        "username": "SlientWaves_em",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

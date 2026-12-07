@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2121486026904613304",
+    "created_at": "2026-11-14T06:16:29.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T07:16:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121487413235036492"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2091050313344307200",
+          "start": 0,
+          "username": "Yannizjy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121487413235036492",
+    "in_reply_to_user_id": "2091050313344307200",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121486026904613304",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yannizjy 严肃支持女神们…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2121486026904613304",
+        "created_at": "2026-11-14T06:16:29.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:16:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121487413235036492"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2091050313344307200",
+              "start": 0,
+              "username": "Yannizjy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121487413235036492",
+        "in_reply_to_user_id": "2091050313344307200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121486026904613304",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yannizjy 严肃支持女神们…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2091050313344307200",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1347260913552789506",
+              "name": "Apple iMessage"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2121486026904613304",
+        "created_at": "2026-11-14T06:10:58.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:10:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121486026904613304"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "自建 AI 应用的上下文工程手册：API 缓存、压缩与记忆召回、API/Claude Code 切换及多端上下文互通。含脱敏教程与离线示例。 - yanke521/context-bridge-guide",
+              "display_url": "github.com/yanke521/conte…",
+              "end": 23,
+              "expanded_url": "https://github.com/yanke521/context-bridge-guide",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2121486031463854080/xh7ZlEry?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2121486031463854080/xh7ZlEry?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "GitHub - yanke521/context-bridge-guide: 自建 AI 应用的上下文工程手册：API 缓存、压缩与记忆召回、API/Claude Code 切换及多端上下文互通。含脱敏教程与离线示例。",
+              "unwound_url": "https://github.com/yanke521/context-bridge-guide",
+              "url": "https://t.co/WSXKzpgAOP"
+            },
+            {
+              "display_url": "x.com/Cheneyc5143631…",
+              "end": 191,
+              "expanded_url": "https://twitter.com/Cheneyc51436310/status/2121472387367805384",
+              "start": 168,
+              "url": "https://t.co/qkUmifiLEb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121486026904613304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 49,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121472387367805384",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/WSXKzpgAOP拌饭更好吃！挞king挞之家严肃支持无花果之家的工作 在果之版本上加入了一些小小调味料 包括但不限于\n1.api cc无缝切换上下文及工具流响应\n2.挞之家上下文压缩摘要机制及备忘录\n3.挞夫之大脑记忆的写入分层召回\n4.多端渠道上下文互通 以aru 自检前端 微信 iMessage为例 https://t.co/qkUmifiLEb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121487413235036492",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6947,
+          "following_count": 649,
+          "like_count": 5994,
+          "listed_count": 3,
+          "media_count": 649,
+          "tweet_count": 9521
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-22T06:31:17.000Z",
+        "description": "一只臭臭的蛋挞 大号@piper_wish",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "piper_wish"
+              }
+            ]
+          }
+        },
+        "id": "2091050313344307200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121486856160514297",
+        "name": "Yanni",
+        "pinned_tweet_id": "2112091830892569007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2091050313344307200/1792396818",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091050728957902848/ve55j4g5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 365,
+          "following_count": 301,
+          "like_count": 1031,
+          "listed_count": 0,
+          "media_count": 205,
+          "tweet_count": 2066
+        },
+        "url": "",
+        "username": "Yannizjy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

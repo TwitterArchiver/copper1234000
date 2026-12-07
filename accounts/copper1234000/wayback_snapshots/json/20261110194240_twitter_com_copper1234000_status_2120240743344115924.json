@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2120216129595650121",
+    "created_at": "2026-11-10T19:42:40.000Z",
+    "display_text_range": [
+      16,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T20:42:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120240743344115924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2021452576315887616",
+          "start": 0,
+          "username": "xiaochuan_0196"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120240743344115924",
+    "in_reply_to_user_id": "2021452576315887616",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120216129595650121",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaochuan_0196 好美貌啊…🥹🥹🥹完美的"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 74628,
+        "height": 2510,
+        "media_key": "13_2120215980785987584",
+        "preview_image_url": "https://pbs.twimg.com/media/HWyFS_HaYAAdPac.jpg",
+        "public_metrics": {
+          "view_count": 106
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120215980785987584/vid/avc1/320x694/YyO71TOFKBCkvnJs.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120215980785987584/vid/avc1/480x1040/HKoBvfYPdnypPVaJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120215980785987584/vid/avc1/590x1280/FRbUEiYV9LwLDD35.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120215980785987584/pl/FkYzoCgGaQ0IE6f8.m3u8"
+          }
+        ],
+        "width": 1156
+      },
+      {
+        "height": 2510,
+        "media_key": "3_2120216097740017664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyFTrjb0AA-i8l.jpg",
+        "width": 1156
+      },
+      {
+        "height": 2510,
+        "media_key": "3_2120216108984840193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyFUVcaMAEzxOe.jpg",
+        "width": 1156
+      },
+      {
+        "height": 2510,
+        "media_key": "3_2120216118568824832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyFU5JaMAAljg7.jpg",
+        "width": 1156
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2120216129595650121",
+        "created_at": "2026-11-10T19:42:40.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:42:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120240743344115924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2021452576315887616",
+              "start": 0,
+              "username": "xiaochuan_0196"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120240743344115924",
+        "in_reply_to_user_id": "2021452576315887616",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120216129595650121",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaochuan_0196 好美貌啊…🥹🥹🥹完美的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120215980785987584",
+            "3_2120216097740017664",
+            "3_2120216108984840193",
+            "3_2120216118568824832"
+          ]
+        },
+        "author_id": "2021452576315887616",
+        "conversation_id": "2120216129595650121",
+        "created_at": "2026-11-10T18:04:51.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:04:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120216129595650121"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/890YPCn7ds",
+              "end": 101,
+              "expanded_url": "https://x.com/xiaochuan_0196/status/2120216129595650121/video/1",
+              "media_key": "13_2120215980785987584",
+              "start": 78,
+              "url": "https://t.co/890YPCn7ds"
+            },
+            {
+              "display_url": "pic.x.com/890YPCn7ds",
+              "end": 101,
+              "expanded_url": "https://x.com/xiaochuan_0196/status/2120216129595650121/video/1",
+              "media_key": "3_2120216097740017664",
+              "start": 78,
+              "url": "https://t.co/890YPCn7ds"
+            },
+            {
+              "display_url": "pic.x.com/890YPCn7ds",
+              "end": 101,
+              "expanded_url": "https://x.com/xiaochuan_0196/status/2120216129595650121/video/1",
+              "media_key": "3_2120216108984840193",
+              "start": 78,
+              "url": "https://t.co/890YPCn7ds"
+            },
+            {
+              "display_url": "pic.x.com/890YPCn7ds",
+              "end": 101,
+              "expanded_url": "https://x.com/xiaochuan_0196/status/2120216129595650121/video/1",
+              "media_key": "3_2120216118568824832",
+              "start": 78,
+              "url": "https://t.co/890YPCn7ds"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120216129595650121",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120215980785987584"
+          },
+          {
+            "media_key": "3_2120216097740017664"
+          },
+          {
+            "media_key": "3_2120216108984840193"
+          },
+          {
+            "media_key": "3_2120216118568824832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 212,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一个用来随机播放聊天记录并生成简单小音乐的功能……本来想做完发的但是卡在音乐上了◐⩊◑ 心思已经被其他勾走……\n最喜欢的还是fable的票根……漂亮大尾巴 https://t.co/890YPCn7ds"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120240743344115924",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6916,
+          "following_count": 631,
+          "like_count": 5932,
+          "listed_count": 3,
+          "media_count": 646,
+          "tweet_count": 9431
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-11T05:14:00.000Z",
+        "description": "现在我们可以出发了吗？",
+        "id": "2021452576315887616",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120232864856072431",
+        "name": "( Ꙭ)",
+        "pinned_tweet_id": "2089644522959675530",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028502645233930241/h4d0AgQj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 116,
+          "following_count": 157,
+          "like_count": 3038,
+          "listed_count": 0,
+          "media_count": 349,
+          "tweet_count": 848
+        },
+        "url": "",
+        "username": "xiaochuan_0196",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

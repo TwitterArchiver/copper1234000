@@ -1,0 +1,190 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2120136448980509042",
+    "created_at": "2026-11-10T13:29:00.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T14:29:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120146707300130938"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2056188471065329664",
+          "start": 0,
+          "username": "Chui_namida"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120146707300130938",
+    "in_reply_to_user_id": "2056188471065329664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120136448980509042",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chui_namida 来我火热的怀里"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2120136448980509042].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2120136448980509042",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2120136448980509042"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2120136448980509042",
+        "created_at": "2026-11-10T13:29:00.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T14:29:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120146707300130938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2056188471065329664",
+              "start": 0,
+              "username": "Chui_namida"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120146707300130938",
+        "in_reply_to_user_id": "2056188471065329664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120136448980509042",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chui_namida 来我火热的怀里"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120146707300130938",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6877,
+          "following_count": 629,
+          "like_count": 5928,
+          "listed_count": 3,
+          "media_count": 646,
+          "tweet_count": 9427
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-18T01:45:19.000Z",
+        "description": "=蒋薰\n我幸福的话谁倒霉都可以\n发点低脂小日常 不要你管",
+        "id": "2056188471065329664",
+        "is_identity_verified": false,
+        "location": "乐山市",
+        "most_recent_tweet_id": "2099221129869381838",
+        "name": "婊绝人寰",
+        "pinned_tweet_id": "2101649777075376627",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056188471065329664/1793817605",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117953932463161344/J635_M-1_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 172,
+          "following_count": 174,
+          "like_count": 4626,
+          "listed_count": 0,
+          "media_count": 580,
+          "tweet_count": 3971
+        },
+        "url": "",
+        "username": "Chui_namida",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

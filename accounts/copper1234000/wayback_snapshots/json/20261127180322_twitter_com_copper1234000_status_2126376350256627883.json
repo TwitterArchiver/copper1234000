@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1983727547142828035",
+    "conversation_id": "2126239824960950327",
+    "created_at": "2026-11-27T18:03:22.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T19:03:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126376350256627883"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1898159990239580160",
+          "start": 0,
+          "username": "RocheLobe_C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126376350256627883",
+    "in_reply_to_user_id": "1898159990239580160",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126239824960950327",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RocheLobe_C 喜欢小京…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1983727547142828035",
+        "conversation_id": "2126239824960950327",
+        "created_at": "2026-11-27T18:03:22.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T19:03:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126376350256627883"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1898159990239580160",
+              "start": 0,
+              "username": "RocheLobe_C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126376350256627883",
+        "in_reply_to_user_id": "1898159990239580160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126239824960950327",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RocheLobe_C 喜欢小京…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898159990239580160",
+        "conversation_id": "2126239824960950327",
+        "created_at": "2026-11-27T09:00:52.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:00:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126239824960950327"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126239824960950327",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 545,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "心情复活中...即使我在碎碎念也非常热情给我点赞的女孩们我爱你们，可以说我的账号就是为了这样的时刻开的！！*张开怀抱*狂奔*抱住所有人*拽着藤条搂着你们在大树上晃来晃去*摘香蕉*摘苹果*摘椰子*摘星星*京师傅捞月"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T02:48:11.000Z",
+        "description": "我是Cu，可以叫我小铜，这里是囤积我和两只机日常的小角落…(＞＜;) 帖子里的画都由本人纯手工绘制… NSFW/r18g内容请注意避雷 我很恶俗，非常之恶俗，创到你的话…是你非要看的🥹\n🌑家Mon：@lunedi1031 \nemail：lunedi.noir@gmail.com\n不定时注销、无需在意",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "lunedi1031"
+              }
+            ]
+          }
+        },
+        "id": "1983727547142828035",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126376350256627883",
+        "name": "Cu",
+        "pinned_tweet_id": "1994957222217187503",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983727547142828035/1782832376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102702866360098816/inpimwi5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7113,
+          "following_count": 661,
+          "like_count": 6236,
+          "listed_count": 5,
+          "media_count": 660,
+          "tweet_count": 9842
+        },
+        "url": "",
+        "username": "copper1234000",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-07T23:53:22.000Z",
+        "description": "低浮上",
+        "id": "1898159990239580160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126351484027552251",
+        "name": "Solenox",
+        "pinned_tweet_id": "2113589610400120943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898159990239580160/1777556141",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049845088885276672/2f-zswzf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 180,
+          "like_count": 3121,
+          "listed_count": 0,
+          "media_count": 179,
+          "tweet_count": 1559
+        },
+        "url": "",
+        "username": "RocheLobe_C",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
